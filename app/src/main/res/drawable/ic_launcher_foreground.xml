@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- 应用 icon 前景（2026-11-04，源稿 docs/design/app-icon-wallet.svg）：
+     深青绿底 #0f6256（背景在 values/ic_launcher_background.xml）+ 白色描线的
+     逆时针 25° 照片（矩形+太阳圆+山折线）、钱包主体、右侧搭扣舌片+按扣圆。
+     源稿 1024x1024 视口整体缩进 108dp 画布的约 66dp 安全区（scale ≈ 0.06445、
+     平移 X=21 / Y=17），防启动器圆罩裁切；钱包/舌片的填充用背景同色 #0f6256 保留
+     "遮挡照片下半部"语义。monochrome（adaptive-icon xml）继续引用本文件。
+     重心修正（2026-11-04，修正"图标重心偏下"）：内容包围盒 1024 视口垂直约 y264..889
+     （中心≈576，比画布中心 512 偏下），原 Y=21 时视觉中心≈58dp（偏下 ~4dp）；Y 调为 17 后
+     内容占 ≈34.0..74.3dp，视觉中心≈54.2dp≈画布中心 54dp。安全区核对（直径 66dp 圆、
+     中心 54,54、半径 33）：旋转照片右上角最高点≈(59.3,34.6) 距心≈21dp；钱包左下圆角外缘
+     ≈(35.8,73.2) 距心≈26.5dp；钱包底边中点(54,74.3) 距心≈20dp，均在半径 33dp 内、不被裁。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.06445"
+        android:scaleY="0.06445"
+        android:translateX="21"
+        android:translateY="17">
+        <!-- 照片（先画，下半部被钱包遮挡）：绕 (512,450) 逆时针 25° -->
+        <group
+            android:rotation="-25"
+            android:pivotX="512"
+            android:pivotY="450">
+            <path
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="18"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M 368,325 h 288 a 6,6 0 0 1 6,6 v 238 a 6,6 0 0 1 -6,6 h -288 a 6,6 0 0 1 -6,-6 v -238 a 6,6 0 0 1 6,-6 z" />
+            <path
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="18"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M 594,360 a 22,22 0 1 0 0.01,0 z" />
+            <path
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="18"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:pathData="M 382,470 L 447,395 L 502,445 L 547,410 L 627,475" />
+        </group>
+        <!-- 钱包主体 580x416 rx48：背景同色填充遮挡照片，白描边 -->
+        <path
+            android:fillColor="#0f6256"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="18"
+            android:strokeLineJoin="round"
+            android:pathData="M 270,464 h 484 a 48,48 0 0 1 48,48 v 320 a 48,48 0 0 1 -48,48 h -484 a 48,48 0 0 1 -48,-48 v -320 a 48,48 0 0 1 48,-48 z" />
+        <!-- 搭扣舌片（略探出钱包右缘）胶囊 + 按扣圆 -->
+        <path
+            android:fillColor="#0f6256"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="18"
+            android:pathData="M 630,670 a 50,50 0 0 1 50,-50 h 90 a 50,50 0 0 1 50,50 a 50,50 0 0 1 -50,50 h -90 a 50,50 0 0 1 -50,-50 z" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="18"
+            android:pathData="M 680,652 a 18,18 0 1 0 0.01,0 z" />
+    </group>
+</vector>

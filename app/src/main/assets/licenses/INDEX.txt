@@ -1,0 +1,1471 @@
+Shutter-Down — offline open-source notices
+Own source: GPL-3.0-only. LICENSE-GPL-3.0.txt is the official complete text.
+Third-party components retain their own licenses; they are not relicensed GPL.
+This inventory is debugRuntimeClasspath, not every unused catalog candidate.
+No claim is made that a production release or complete corresponding source distribution exists.
+Artifact SHA-256 below fixes exact binary inputs. Source/POM URLs and metadata follow.
+Original bundled notices are in ORIGINAL-NOTICES.txt, unedited between separators.
+Apache components without bundled text use the official Apache-2.0.txt included here.
+Copyright is copied only when upstream supplies it; none is invented.
+
+androidx.activity:activity-compose:1.13.0
+  Binary SHA-256: 2b5da3033d4924e833868e140c3edfc0c03208710b6b9fb2c9d9a47560ba55fa
+  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0-sources.jar
+  name: Activity Compose
+  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/activity/activity-compose/LICENSE.txt
+
+androidx.activity:activity-ktx:1.13.0
+  Binary SHA-256: b5541dc5f74e35389f1e9fdca8b5770c49d2c1360de16f398ce5c1e07a003244
+  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0-sources.jar
+  name: Activity Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/activity/activity-ktx/LICENSE.txt
+
+androidx.activity:activity:1.13.0
+  Binary SHA-256: bd4f19a5f00effed0eecad0a310b1f2169b9fc66236a3ba743a222eb77747ee1
+  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0-sources.jar
+  name: Activity
+  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/activity/activity/LICENSE.txt
+
+androidx.annotation:annotation-experimental:1.5.0
+  Binary SHA-256: 02b0a4256618f85386c92e5cec166dc7f300820888a290227a3c0c65b82cbb36
+  POM: https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.5.0/annotation-experimental-1.5.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.5.0/annotation-experimental-1.5.0-sources.jar
+  name: Experimental annotation
+  url: https://developer.android.com/jetpack/androidx/releases/annotation#1.5.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/annotation/annotation-experimental/LICENSE.txt
+
+androidx.annotation:annotation-jvm:1.11.0
+  Binary SHA-256: a83b827cc17fd6b41c7bf5e7a2a2b40a0895b00b3e30fdfdb820b49dc7b667f3
+  POM: https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.11.0/annotation-jvm-1.11.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.11.0/annotation-jvm-1.11.0-sources.jar
+  name: Annotation
+  url: https://developer.android.com/jetpack/androidx/releases/annotation#1.11.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/annotation/annotation/LICENSE.txt
+
+androidx.appcompat:appcompat-resources:1.8.0
+  Binary SHA-256: 3fe48cc3df409bed03063a4f5f5f9f8c51f1d63ea9e88d41e6489bf58495a5af
+  POM: https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat-resources/1.8.0/appcompat-resources-1.8.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat-resources/1.8.0/appcompat-resources-1.8.0-sources.jar
+  name: AppCompat Resources
+  url: https://developer.android.com/jetpack/androidx/releases/appcompat#1.8.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/appcompat/appcompat-resources/LICENSE.txt
+
+androidx.appcompat:appcompat:1.8.0
+  Binary SHA-256: 773f79306eb0ca2447af8752e923ce6269e201e7fe6b275cc76e2998ee87e838
+  POM: https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat/1.8.0/appcompat-1.8.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat/1.8.0/appcompat-1.8.0-sources.jar
+  name: AppCompat
+  url: https://developer.android.com/jetpack/androidx/releases/appcompat#1.8.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/appcompat/appcompat/LICENSE.txt
+
+androidx.arch.core:core-common:2.2.0
+  Binary SHA-256: 65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41
+  POM: https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0-sources.jar
+  name: Android Arch-Common
+  url: https://developer.android.com/jetpack/androidx/releases/arch-core#2.2.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.arch.core:core-runtime:2.2.0
+  Binary SHA-256: a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47
+  POM: https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0-sources.jar
+  name: Android Arch-Runtime
+  url: https://developer.android.com/jetpack/androidx/releases/arch-core#2.2.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.autofill:autofill:1.0.0
+  Binary SHA-256: c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd
+  POM: https://dl.google.com/dl/android/maven2/androidx/autofill/autofill/1.0.0/autofill-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/autofill/autofill/1.0.0/autofill-1.0.0-sources.jar
+  name: AndroidX Autofill
+  url: https://developer.android.com/jetpack/androidx
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.biometric:biometric:1.1.0
+  Binary SHA-256: 270c7b7d99942d5ec1dd88594e4648feb33d8e31d8c3c2ab2321d49d9abdfc1f
+  POM: https://dl.google.com/dl/android/maven2/androidx/biometric/biometric/1.1.0/biometric-1.1.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/biometric/biometric/1.1.0/biometric-1.1.0-sources.jar
+  name: Biometric
+  url: https://developer.android.com/jetpack/androidx/releases/biometric#1.1.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.collection:collection-jvm:1.6.0
+  Binary SHA-256: 839fcec147704611a222159fa84e3e062f68eee80caa549ddd1222d5210a13df
+  POM: https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.6.0/collection-jvm-1.6.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.6.0/collection-jvm-1.6.0-sources.jar
+  name: collections
+  url: https://developer.android.com/jetpack/androidx/releases/collection#1.6.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/collection/collection/LICENSE.txt
+
+androidx.collection:collection-ktx:1.6.0
+  Binary SHA-256: 939b4a8697640e77d83e4e8b4c4a9d18f8130198c5961194af8dd9db9dc7c353
+  POM: https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.6.0/collection-ktx-1.6.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.6.0/collection-ktx-1.6.0-sources.jar
+  name: Collections Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/collection#1.6.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/collection/collection-ktx/LICENSE.txt
+
+androidx.compose.animation:animation-android:1.13.1
+  Binary SHA-256: c2e72e00cc93b0896806988712bcbc5b76cafcb7ad1c8649b67453d92efc8300
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.13.1/animation-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.13.1/animation-android-1.13.1-sources.jar
+  name: Compose Animation
+  url: https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/animation/animation/LICENSE.txt
+
+androidx.compose.animation:animation-core-android:1.13.1
+  Binary SHA-256: dae3960050695b3f73a9eb685eeacfdcafecf460a85a9c2a8582685411c6eeea
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.13.1/animation-core-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.13.1/animation-core-android-1.13.1-sources.jar
+  name: Compose Animation Core
+  url: https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/animation/animation-core/LICENSE.txt
+
+androidx.compose.foundation:foundation-android:1.13.1
+  Binary SHA-256: e591e63ca950ae6d8caa0134e12bf5be76915d3e50fe1adb58aeb001849e49ee
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.13.1/foundation-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.13.1/foundation-android-1.13.1-sources.jar
+  name: Compose Foundation
+  url: https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/foundation/foundation/LICENSE.txt
+
+androidx.compose.foundation:foundation-layout-android:1.13.1
+  Binary SHA-256: db923ea4ed384175d801a23c796fc31fd9f72821fa3160fe0a308fea3d56dc6f
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.13.1/foundation-layout-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.13.1/foundation-layout-android-1.13.1-sources.jar
+  name: Compose Layouts
+  url: https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt
+
+androidx.compose.material3:material3-android:1.5.0
+  Binary SHA-256: dd17540643810cd13007f64c85091fd98c6f7e7619437d2fd18e0c2e41155ee1
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar
+  name: Compose Material3 Components
+  url: https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/material3/material3/LICENSE.txt
+
+androidx.compose.material3:material3-ripple-android:1.5.0
+  Binary SHA-256: 8d947b02b21f6af335dbb92332a09d3029955cc5f62d8e3116b4474b04f30848
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-ripple-android/1.5.0/material3-ripple-android-1.5.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-ripple-android/1.5.0/material3-ripple-android-1.5.0-sources.jar
+  name: Compose Material3 Ripple
+  url: https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/material3/material3-ripple/LICENSE.txt
+
+androidx.compose.material:material-icons-core-android:1.7.8
+  Binary SHA-256: 332c06b25e662cc417fb087e76b8faa5cb249f4992ffa3360084a3d4ab882284
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/material/material-icons-core-android/1.7.8/material-icons-core-android-1.7.8.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/material/material-icons-core-android/1.7.8/material-icons-core-android-1.7.8-sources.jar
+  name: Compose Material Icons Core
+  url: https://developer.android.com/jetpack/androidx/releases/compose-material#1.7.8
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.compose.material:material-ripple-android:1.13.1
+  Binary SHA-256: 06c56428fbcd7f8bfd1ca2e4667fba374e790143165f66829e0987781fb83c7f
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.13.1/material-ripple-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.13.1/material-ripple-android-1.13.1-sources.jar
+  name: Compose Material Ripple
+  url: https://developer.android.com/jetpack/androidx/releases/compose-material#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/material/material-ripple/LICENSE.txt
+
+androidx.compose.runtime:runtime-android:1.13.1
+  Binary SHA-256: 245e70e0f13d63b590cbe165704cc8158d241ee726525844bc2277bffa9b4c99
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.13.1/runtime-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.13.1/runtime-android-1.13.1-sources.jar
+  name: Compose Runtime
+  url: https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/runtime/runtime/LICENSE.txt
+
+androidx.compose.runtime:runtime-annotation-android:1.13.1
+  Binary SHA-256: 3084d96cdbf2f1f6d7783bc12c38928cca55328ef4045e9bee6f9ea5409f94a0
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.13.1/runtime-annotation-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.13.1/runtime-annotation-android-1.13.1-sources.jar
+  name: Compose Runtime Annotation
+  url: https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt
+
+androidx.compose.runtime:runtime-retain-android:1.13.1
+  Binary SHA-256: aaa94e4f3edc8152cc78b95dababefab433c21bbd0e76db52f7a8a2d2910fe7d
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-retain-android/1.13.1/runtime-retain-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-retain-android/1.13.1/runtime-retain-android-1.13.1-sources.jar
+  name: Compose Runtime Retain
+  url: https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt
+
+androidx.compose.runtime:runtime-saveable-android:1.13.1
+  Binary SHA-256: ed6bab1da36afa5b3d0937a33a3129727c4e9d53a8df0031f8db24a24b486af5
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.13.1/runtime-saveable-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.13.1/runtime-saveable-android-1.13.1-sources.jar
+  name: Compose Saveable
+  url: https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt
+
+androidx.compose.ui:ui-android:1.13.1
+  Binary SHA-256: f8794175155520e06cbdff2e16d6bbe7a36e91710dd58f67ffb4cb1db30e2929
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.13.1/ui-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.13.1/ui-android-1.13.1-sources.jar
+  name: Compose UI
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui/LICENSE.txt
+
+androidx.compose.ui:ui-geometry-android:1.13.1
+  Binary SHA-256: 1037ce0bf6112e29adb024fd45a448362d13d7a71f5bd17e7ae1f7cadc64ab39
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.13.1/ui-geometry-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.13.1/ui-geometry-android-1.13.1-sources.jar
+  name: Compose Geometry
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt
+
+androidx.compose.ui:ui-graphics-android:1.13.1
+  Binary SHA-256: 9e08311527120c308670e422b291fe034be8ff282958cef4414bdbb36072ad4c
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.13.1/ui-graphics-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.13.1/ui-graphics-android-1.13.1-sources.jar
+  name: Compose Graphics
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt
+
+androidx.compose.ui:ui-text-android:1.13.1
+  Binary SHA-256: 95c7bf8dfbf5863c8c5d8afa82ad3228fc08e17fa65e353c12ea28a50138b406
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.13.1/ui-text-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.13.1/ui-text-android-1.13.1-sources.jar
+  name: Compose UI Text
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui-text/LICENSE.txt
+
+androidx.compose.ui:ui-tooling-android:1.13.1
+  Binary SHA-256: 1a558208eaa653ddd7cdd17995c2be38752ec5a6e0606b33b72cbce7659780df
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-android/1.13.1/ui-tooling-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-android/1.13.1/ui-tooling-android-1.13.1-sources.jar
+  name: Compose Tooling
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui-tooling/LICENSE.txt
+
+androidx.compose.ui:ui-tooling-data-android:1.13.1
+  Binary SHA-256: bf9d270c9723c1488266d8e7f9c4b60c6e9065e0bf2cd3bdda4a997028f10b1a
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-data-android/1.13.1/ui-tooling-data-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-data-android/1.13.1/ui-tooling-data-android-1.13.1-sources.jar
+  name: Compose Tooling Data
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui-tooling-data/LICENSE.txt
+
+androidx.compose.ui:ui-tooling-preview-android:1.13.1
+  Binary SHA-256: 0c8bb8179553ad827225c1ce0d71532e19600d28e810e272373ac61c2cdd9de8
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-preview-android/1.13.1/ui-tooling-preview-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-preview-android/1.13.1/ui-tooling-preview-android-1.13.1-sources.jar
+  name: Compose UI Preview Tooling
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui-tooling-preview/LICENSE.txt
+
+androidx.compose.ui:ui-unit-android:1.13.1
+  Binary SHA-256: 10fbc628a400dd2b2a29a416b34a73c9e40c20fd345ec1cff7715c164d7ed798
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.13.1/ui-unit-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.13.1/ui-unit-android-1.13.1-sources.jar
+  name: Compose Unit
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui-unit/LICENSE.txt
+
+androidx.compose.ui:ui-util-android:1.13.1
+  Binary SHA-256: 130b04cb44767a1565e7adaf622733530dc7ca56ffae13d8bf30212c22325d9f
+  POM: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.13.1/ui-util-android-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.13.1/ui-util-android-1.13.1-sources.jar
+  name: Compose Util
+  url: https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/compose/ui/ui-util/LICENSE.txt
+
+androidx.concurrent:concurrent-futures:1.1.0
+  Binary SHA-256: 0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e
+  POM: https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0-sources.jar
+  name: AndroidX Futures
+  url: https://developer.android.com/topic/libraries/architecture/index.html
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.core:core-ktx:1.19.1
+  Binary SHA-256: 9a3e2919e64026ad18b42bf9931e8fea90a6a70e95e13a26519841e926fe5913
+  POM: https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.19.1/core-ktx-1.19.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.19.1/core-ktx-1.19.1-sources.jar
+  name: Core Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/core#1.19.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/core/core-ktx/LICENSE.txt
+
+androidx.core:core-viewtree:1.0.0
+  Binary SHA-256: dc1b678d58ebcf2bfa1587be68ff826694ce3d221251b9ef30d4d4b36297e6de
+  POM: https://dl.google.com/dl/android/maven2/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0-sources.jar
+  name: androidx.core:core-viewtree
+  url: https://developer.android.com/jetpack/androidx/releases/core#1.0.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/core/core-viewtree/LICENSE.txt
+
+androidx.core:core:1.19.1
+  Binary SHA-256: 08108ea780205bd54603088a62a6dd5378f63bd25542674be24cd4cdb8191a09
+  POM: https://dl.google.com/dl/android/maven2/androidx/core/core/1.19.1/core-1.19.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/core/core/1.19.1/core-1.19.1-sources.jar
+  name: Core
+  url: https://developer.android.com/jetpack/androidx/releases/core#1.19.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/core/core/LICENSE.txt
+
+androidx.cursoradapter:cursoradapter:1.0.0
+  Binary SHA-256: a81c8fe78815fa47df5b749deb52727ad11f9397da58b16017f4eb2c11e28564
+  POM: https://dl.google.com/dl/android/maven2/androidx/cursoradapter/cursoradapter/1.0.0/cursoradapter-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/cursoradapter/cursoradapter/1.0.0/cursoradapter-1.0.0-sources.jar
+  name: Android Support Library Cursor Adapter
+  url: http://developer.android.com/tools/extras/support-library.html
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.customview:customview-poolingcontainer:1.0.0
+  Binary SHA-256: 3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752
+  POM: https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0-sources.jar
+  name: androidx.customview:poolingcontainer
+  url: https://developer.android.com/jetpack/androidx/releases/customview#1.0.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.customview:customview:1.0.0
+  Binary SHA-256: 20e5b8f6526a34595a604f56718da81167c0b40a7a94a57daa355663f2594df2
+  POM: https://dl.google.com/dl/android/maven2/androidx/customview/customview/1.0.0/customview-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/customview/customview/1.0.0/customview-1.0.0-sources.jar
+  name: Android Support Library Custom View
+  url: http://developer.android.com/tools/extras/support-library.html
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.drawerlayout:drawerlayout:1.0.0
+  Binary SHA-256: 9402442cdc5a43cf62fb14f8cf98c63342d4d9d9b805c8033c6cf7e802749ac1
+  POM: https://dl.google.com/dl/android/maven2/androidx/drawerlayout/drawerlayout/1.0.0/drawerlayout-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/drawerlayout/drawerlayout/1.0.0/drawerlayout-1.0.0-sources.jar
+  name: Android Support Library Drawer Layout
+  url: http://developer.android.com/tools/extras/support-library.html
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.emoji2:emoji2-views-helper:1.7.0
+  Binary SHA-256: 351637d4ac71ddb3efb9ff25fe2017169311e10aeb3c73148883e132a57841cc
+  POM: https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2-views-helper/1.7.0/emoji2-views-helper-1.7.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2-views-helper/1.7.0/emoji2-views-helper-1.7.0-sources.jar
+  name: Emoji2 Views Helper
+  url: https://developer.android.com/jetpack/androidx/releases/emoji2#1.7.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/emoji2/emoji2-views-helper/LICENSE.txt
+
+androidx.emoji2:emoji2:1.7.0
+  Binary SHA-256: 121738bd60060c7bb3742f10c034edc93f2a38b6de8ca8648bc799eda65b1bbf
+  POM: https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.7.0/emoji2-1.7.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.7.0/emoji2-1.7.0-sources.jar
+  name: Emoji2
+  url: https://developer.android.com/jetpack/androidx/releases/emoji2#1.7.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/emoji2/emoji2/LICENSE.txt
+
+androidx.exifinterface:exifinterface:1.4.2
+  Binary SHA-256: 6bb2b68682a2023c55f35f941444ffea0157947b061e4fd7606ba935e2e77425
+  POM: https://dl.google.com/dl/android/maven2/androidx/exifinterface/exifinterface/1.4.2/exifinterface-1.4.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/exifinterface/exifinterface/1.4.2/exifinterface-1.4.2-sources.jar
+  name: ExifInterface
+  url: https://developer.android.com/jetpack/androidx/releases/exifinterface#1.4.2
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/exifinterface/exifinterface/LICENSE.txt
+
+androidx.fragment:fragment-ktx:1.8.5
+  Binary SHA-256: 8023b7963ec91db7d005d3e915faa78b5c1a2b3cadbfd90a1fd29eb299af494c
+  POM: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment-ktx/1.8.5/fragment-ktx-1.8.5.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment-ktx/1.8.5/fragment-ktx-1.8.5-sources.jar
+  name: Fragment Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/fragment#1.8.5
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.fragment:fragment:1.8.5
+  Binary SHA-256: 1dcb3a05d1b4815951eb492d80e883add888d5f24429d6423a8ad7fae14f48cd
+  POM: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.8.5/fragment-1.8.5.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.8.5/fragment-1.8.5-sources.jar
+  name: fragment
+  url: https://developer.android.com/jetpack/androidx/releases/fragment#1.8.5
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.graphics:graphics-path:1.1.0
+  Binary SHA-256: d031370d45ba4129a175fe9de913328a512b01a3c267e0eaf6b9b759f35842ae
+  POM: https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-path/1.1.0/graphics-path-1.1.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-path/1.1.0/graphics-path-1.1.0-sources.jar
+  name: Android Graphics Path
+  url: https://developer.android.com/jetpack/androidx/releases/graphics#1.1.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/graphics/graphics-path/LICENSE.txt
+
+androidx.graphics:graphics-shapes-android:1.1.0
+  Binary SHA-256: 1c959206c3c917f261897b33c2fe9d8263686475091a497ce08f0210a0ff0eec
+  POM: https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-shapes-android/1.1.0/graphics-shapes-android-1.1.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-shapes-android/1.1.0/graphics-shapes-android-1.1.0-sources.jar
+  name: Graphics Shapes
+  url: https://developer.android.com/jetpack/androidx/releases/graphics#1.1.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/graphics/graphics-shapes/LICENSE.txt
+
+androidx.interpolator:interpolator:1.0.0
+  Binary SHA-256: 33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a
+  POM: https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0-sources.jar
+  name: Android Support Library Interpolators
+  url: http://developer.android.com/tools/extras/support-library.html
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.lifecycle:lifecycle-common-java8:2.11.1
+  Binary SHA-256: 895e71679cd319db8140664d650af6695b0530f5896be9b8ecccd24cc4f6674f
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-java8/2.11.1/lifecycle-common-java8-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-java8/2.11.1/lifecycle-common-java8-2.11.1-sources.jar
+  name: Lifecycle-Common for Java 8
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt
+
+androidx.lifecycle:lifecycle-common-jvm:2.11.1
+  Binary SHA-256: e6a66e67b9f63a0fb6344f165c1d872376e5fe6d235bffb138af45122cf452a9
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.11.1/lifecycle-common-jvm-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.11.1/lifecycle-common-jvm-2.11.1-sources.jar
+  name: Lifecycle-Common
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt
+
+androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.1
+  Binary SHA-256: 7b2fa180b01bc15304bc68b9823f7ab553aa5760f5b65c8cd9745fd90de2c0d8
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core-ktx/2.11.1/lifecycle-livedata-core-ktx-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core-ktx/2.11.1/lifecycle-livedata-core-ktx-2.11.1-sources.jar
+  name: LiveData Core Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-livedata-core-ktx/LICENSE.txt
+
+androidx.lifecycle:lifecycle-livedata-core:2.11.1
+  Binary SHA-256: ca91fb3d46a7ba74eceeba816abfd28e885aa2121daa74851f021e1600c06d0e
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.11.1/lifecycle-livedata-core-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.11.1/lifecycle-livedata-core-2.11.1-sources.jar
+  name: Lifecycle LiveData Core
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-livedata-core/LICENSE.txt
+
+androidx.lifecycle:lifecycle-livedata:2.11.1
+  Binary SHA-256: 917081edc738291d8764fa95aa796730a3a0e2b5b70ac9e22cd5345134ce6405
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata/2.11.1/lifecycle-livedata-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata/2.11.1/lifecycle-livedata-2.11.1-sources.jar
+  name: Lifecycle LiveData
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-livedata/LICENSE.txt
+
+androidx.lifecycle:lifecycle-process:2.11.1
+  Binary SHA-256: b5a3dcc64a185badb88784c16a1c9b229529410cc8776cec3c4b624a4189135a
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.11.1/lifecycle-process-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.11.1/lifecycle-process-2.11.1-sources.jar
+  name: Lifecycle Process
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-process/LICENSE.txt
+
+androidx.lifecycle:lifecycle-runtime-android:2.11.1
+  Binary SHA-256: f2d47c2a332fe66a0119958c5d7e4ad8e8f9c1da0672adf00bbd728791c91481
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.11.1/lifecycle-runtime-android-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.11.1/lifecycle-runtime-android-2.11.1-sources.jar
+  name: Lifecycle Runtime
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-runtime/LICENSE.txt
+
+androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1
+  Binary SHA-256: 74ba4d662557b0d88d32301f63b1e995c9d1b7d9e48dd72d1476c1d252b2d944
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose-android/2.11.1/lifecycle-runtime-compose-android-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose-android/2.11.1/lifecycle-runtime-compose-android-2.11.1-sources.jar
+  name: Lifecycle Runtime Compose
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt
+
+androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1
+  Binary SHA-256: e455fb2d40292c6050d33fbfc5d7575487f957e17ddbbe38aa12f58088ce315a
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.11.1/lifecycle-runtime-ktx-android-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.11.1/lifecycle-runtime-ktx-android-2.11.1-sources.jar
+  name: Lifecycle Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-runtime-ktx/LICENSE.txt
+
+androidx.lifecycle:lifecycle-viewmodel-android:2.11.1
+  Binary SHA-256: 5305020bb0eb1944014407ec16b1c056eba196baa5a4693c05b2267d32e96331
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.11.1/lifecycle-viewmodel-android-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.11.1/lifecycle-viewmodel-android-2.11.1-sources.jar
+  name: Lifecycle ViewModel
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt
+
+androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1
+  Binary SHA-256: ccbd1f3ed5683847240aec4e3005f3e39178aa0884491b68a905b86b80a71075
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-compose-android/2.11.1/lifecycle-viewmodel-compose-android-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-compose-android/2.11.1/lifecycle-viewmodel-compose-android-2.11.1-sources.jar
+  name: Lifecycle ViewModel Compose
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-viewmodel-compose/LICENSE.txt
+
+androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1
+  Binary SHA-256: 9319f246bb273721a50cd03b50536cbb29f01694ce4df3c132787946dbb32070
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.11.1/lifecycle-viewmodel-ktx-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.11.1/lifecycle-viewmodel-ktx-2.11.1-sources.jar
+  name: Lifecycle ViewModel Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-viewmodel-ktx/LICENSE.txt
+
+androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1
+  Binary SHA-256: 0956b541392dbb4f05387b045829079433276c6fc221fc494e9cf4378cc95448
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.11.1/lifecycle-viewmodel-savedstate-android-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.11.1/lifecycle-viewmodel-savedstate-android-2.11.1-sources.jar
+  name: Lifecycle ViewModel with SavedState
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt
+
+androidx.lifecycle:lifecycle-viewmodel:2.11.1
+  Binary SHA-256: 4b809cf9eb7323d200504e95921feb777ff080215cadb8237742d5ed0ba5b792
+  POM: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.11.1/lifecycle-viewmodel-2.11.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.11.1/lifecycle-viewmodel-2.11.1-sources.jar
+  name: Lifecycle ViewModel
+  url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.11.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt
+
+androidx.loader:loader:1.0.0
+  Binary SHA-256: 11f735cb3b55c458d470bed9e25254375b518b4b1bad6926783a7026db0f5025
+  POM: https://dl.google.com/dl/android/maven2/androidx/loader/loader/1.0.0/loader-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/loader/loader/1.0.0/loader-1.0.0-sources.jar
+  name: Android Support Library loader
+  url: http://developer.android.com/tools/extras/support-library.html
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.navigation:navigation-common-android:2.10.2
+  Binary SHA-256: b231c0345d98d62de551ea5ffd94a955910ac2bb3cc61ae94fca4219e7c323f2
+  POM: https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-common-android/2.10.2/navigation-common-android-2.10.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-common-android/2.10.2/navigation-common-android-2.10.2-sources.jar
+  name: Navigation Common
+  url: https://developer.android.com/jetpack/androidx/releases/navigation#2.10.2
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/navigation/navigation-common/LICENSE.txt
+
+androidx.navigation:navigation-compose-android:2.10.2
+  Binary SHA-256: 659fd5bb30acf15f52c5a21475cf85618af603aca78660110e514b2df7df3110
+  POM: https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-compose-android/2.10.2/navigation-compose-android-2.10.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-compose-android/2.10.2/navigation-compose-android-2.10.2-sources.jar
+  name: Compose Navigation
+  url: https://developer.android.com/jetpack/androidx/releases/navigation#2.10.2
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/navigation/navigation-compose/LICENSE.txt
+
+androidx.navigation:navigation-runtime-android:2.10.2
+  Binary SHA-256: 91a240425d3ea6702e5d8eabef52d23155e5856f6528ea33f06a5f60e3ef4b4f
+  POM: https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-runtime-android/2.10.2/navigation-runtime-android-2.10.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-runtime-android/2.10.2/navigation-runtime-android-2.10.2-sources.jar
+  name: Navigation Runtime
+  url: https://developer.android.com/jetpack/androidx/releases/navigation#2.10.2
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/navigation/navigation-runtime/LICENSE.txt
+
+androidx.navigationevent:navigationevent-android:1.1.2
+  Binary SHA-256: 40a357103ab703762bf434f424a8486be18652b4aa25110f0d635a4cef5dcd63
+  POM: https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-android/1.1.2/navigationevent-android-1.1.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-android/1.1.2/navigationevent-android-1.1.2-sources.jar
+  name: Navigation Event
+  url: https://developer.android.com/jetpack/androidx/releases/navigationevent#1.1.2
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/navigationevent/navigationevent/LICENSE.txt
+
+androidx.navigationevent:navigationevent-compose-android:1.1.2
+  Binary SHA-256: ac9773dc9076d3b035ccf5494316d78a5f9abc18a8fa73fb211f92957286e1aa
+  POM: https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-compose-android/1.1.2/navigationevent-compose-android-1.1.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-compose-android/1.1.2/navigationevent-compose-android-1.1.2-sources.jar
+  name: NavigationEvent Compose
+  url: https://developer.android.com/jetpack/androidx/releases/navigationevent#1.1.2
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/navigationevent/navigationevent-compose/LICENSE.txt
+
+androidx.profileinstaller:profileinstaller:1.4.1
+  Binary SHA-256: b519f9317ded1e2c1c2993038c0692e30da326ca99097d9331ff2d3a5861a428
+  POM: https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.4.1/profileinstaller-1.4.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.4.1/profileinstaller-1.4.1-sources.jar
+  name: Profile Installer
+  url: https://developer.android.com/jetpack/androidx/releases/profileinstaller#1.4.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/profileinstaller/profileinstaller/LICENSE.txt
+
+androidx.resourceinspection:resourceinspection-annotation:1.0.1
+  Binary SHA-256: 8cff870ec6fb31db48a52f4a792335b4bf8de07e03bd37823181526433ccd5cb
+  POM: https://dl.google.com/dl/android/maven2/androidx/resourceinspection/resourceinspection-annotation/1.0.1/resourceinspection-annotation-1.0.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/resourceinspection/resourceinspection-annotation/1.0.1/resourceinspection-annotation-1.0.1-sources.jar
+  name: Android Resource Inspection - Annotations
+  url: https://developer.android.com/jetpack/androidx/releases/resourceinspection#1.0.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.room:room-common-jvm:2.8.5
+  Binary SHA-256: dc7b4e1a75a790f29c97afd5516b8bf8002d9b6e83e295bc569b33566f3b1ec0
+  POM: https://dl.google.com/dl/android/maven2/androidx/room/room-common-jvm/2.8.5/room-common-jvm-2.8.5.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/room/room-common-jvm/2.8.5/room-common-jvm-2.8.5-sources.jar
+  name: Room-Common
+  url: https://developer.android.com/jetpack/androidx/releases/room#2.8.5
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/room/room-common/LICENSE.txt
+
+androidx.room:room-ktx:2.8.5
+  Binary SHA-256: 9eddc00f8a23a169b7fbbcec72600f3580e15c92fc4fcdbf48fae6ee69247033
+  POM: https://dl.google.com/dl/android/maven2/androidx/room/room-ktx/2.8.5/room-ktx-2.8.5.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/room/room-ktx/2.8.5/room-ktx-2.8.5-sources.jar
+  name: Room Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/room#2.8.5
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/room/room-ktx/LICENSE.txt
+
+androidx.room:room-runtime-android:2.8.5
+  Binary SHA-256: ab6f951f6e7b63ed419eaf740b34dbe51560532f78289fd9c5dadabf46401dba
+  POM: https://dl.google.com/dl/android/maven2/androidx/room/room-runtime-android/2.8.5/room-runtime-android-2.8.5.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/room/room-runtime-android/2.8.5/room-runtime-android-2.8.5-sources.jar
+  name: Room-Runtime
+  url: https://developer.android.com/jetpack/androidx/releases/room#2.8.5
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/room/room-runtime/LICENSE.txt
+
+androidx.savedstate:savedstate-android:1.5.0
+  Binary SHA-256: c191b2b0d3ed2f765743e634f213c0e8150825547810789fc13487332bfc9cd3
+  POM: https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-android/1.5.0/savedstate-android-1.5.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-android/1.5.0/savedstate-android-1.5.0-sources.jar
+  name: Saved State
+  url: https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/savedstate/savedstate/LICENSE.txt
+
+androidx.savedstate:savedstate-compose-android:1.5.0
+  Binary SHA-256: 01682c0de6796d31f9c7863bb18e65443e512e4dc95a13cc8c3d0d4931c2c10b
+  POM: https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-compose-android/1.5.0/savedstate-compose-android-1.5.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-compose-android/1.5.0/savedstate-compose-android-1.5.0-sources.jar
+  name: Saved State Compose
+  url: https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/savedstate/savedstate-compose/LICENSE.txt
+
+androidx.savedstate:savedstate-ktx:1.5.0
+  Binary SHA-256: 1de99f31e90d55828e1f00f856274410e6e3e997605a40d478e7065c38b3252e
+  POM: https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.5.0/savedstate-ktx-1.5.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.5.0/savedstate-ktx-1.5.0-sources.jar
+  name: SavedState Kotlin Extensions
+  url: https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/savedstate/savedstate-ktx/LICENSE.txt
+
+androidx.sqlite:sqlite-android:2.6.2
+  Binary SHA-256: 514f8de4f7bdba2fa8d748d2b22fdcdfb623bd3770a667bf0adc0ad259f03ed2
+  POM: https://dl.google.com/dl/android/maven2/androidx/sqlite/sqlite-android/2.6.2/sqlite-android-2.6.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/sqlite/sqlite-android/2.6.2/sqlite-android-2.6.2-sources.jar
+  name: SQLite
+  url: https://developer.android.com/jetpack/androidx/releases/sqlite#2.6.2
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/sqlite/sqlite/LICENSE.txt
+
+androidx.sqlite:sqlite-framework-android:2.6.2
+  Binary SHA-256: b19125c7fff34222e0f380361fc179ab214e4d82e1a50b0c068ca26c851a6231
+  POM: https://dl.google.com/dl/android/maven2/androidx/sqlite/sqlite-framework-android/2.6.2/sqlite-framework-android-2.6.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/sqlite/sqlite-framework-android/2.6.2/sqlite-framework-android-2.6.2-sources.jar
+  name: SQLite Framework Integration
+  url: https://developer.android.com/jetpack/androidx/releases/sqlite#2.6.2
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/sqlite/sqlite-framework/LICENSE.txt
+
+androidx.startup:startup-runtime:1.1.1
+  Binary SHA-256: e0a6329a371262fe4c450372b70fdaf33b769ef6917094723787cfce896b1dd3
+  POM: https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-sources.jar
+  name: Android App Startup Runtime
+  url: https://developer.android.com/jetpack/androidx/releases/startup#1.1.1
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.tracing:tracing:1.2.0
+  Binary SHA-256: 6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2
+  POM: https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0-sources.jar
+  name: Android Tracing
+  url: https://developer.android.com/jetpack/androidx/releases/tracing#1.2.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.vectordrawable:vectordrawable-animated:1.1.0
+  Binary SHA-256: 76da2c502371d9c38054df5e2b248d00da87809ed058f3363eae87ce5e2403f8
+  POM: https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable-animated/1.1.0/vectordrawable-animated-1.1.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable-animated/1.1.0/vectordrawable-animated-1.1.0-sources.jar
+  name: Android Support AnimatedVectorDrawable
+  url: https://developer.android.com/jetpack/androidx
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.vectordrawable:vectordrawable:1.1.0
+  Binary SHA-256: 46fd633ac01b49b7fcabc263bf098c5a8b9e9a69774d234edcca04fb02df8e26
+  POM: https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable/1.1.0/vectordrawable-1.1.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable/1.1.0/vectordrawable-1.1.0-sources.jar
+  name: Android Support VectorDrawable
+  url: https://developer.android.com/jetpack/androidx
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.versionedparcelable:versionedparcelable:1.1.1
+  Binary SHA-256: 57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4
+  POM: https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-sources.jar
+  name: VersionedParcelable
+  url: http://developer.android.com/tools/extras/support-library.html
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.viewpager:viewpager:1.0.0
+  Binary SHA-256: 147af4e14a1984010d8f155e5e19d781f03c1d70dfed02a8e0d18428b8fc8682
+  POM: https://dl.google.com/dl/android/maven2/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0-sources.jar
+  name: Android Support Library View Pager
+  url: http://developer.android.com/tools/extras/support-library.html
+  scm/url: http://source.android.com
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+androidx.window:window-core-android:1.5.0
+  Binary SHA-256: d0d50db0756194a6d49a66ad8dafd17b24b4c5fbd8379375056e2eb9bdfeaf22
+  POM: https://dl.google.com/dl/android/maven2/androidx/window/window-core-android/1.5.0/window-core-android-1.5.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/window/window-core-android/1.5.0/window-core-android-1.5.0-sources.jar
+  name: WindowManager Core
+  url: https://developer.android.com/jetpack/androidx/releases/window#1.5.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/window/window-core/LICENSE.txt
+
+androidx.window:window:1.5.0
+  Binary SHA-256: 5de2d48aa578402f46deb5294a955cee62f0c7d8c1840ef626fc7afb8abe22f9
+  POM: https://dl.google.com/dl/android/maven2/androidx/window/window/1.5.0/window-1.5.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/window/window/1.5.0/window-1.5.0-sources.jar
+  name: WindowManager
+  url: https://developer.android.com/jetpack/androidx/releases/window#1.5.0
+  scm/url: https://cs.android.com/androidx/platform/frameworks/support
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: The Android Open Source Project
+  Bundled original: META-INF/androidx/window/window/LICENSE.txt
+
+com.google.accompanist:accompanist-drawablepainter:0.37.3
+  Binary SHA-256: 0453c4c54ec3ef13ae18b83300f1d2a078b1ca92d3a3781437516630e3b850df
+  POM: https://repo.maven.apache.org/maven2/com/google/accompanist/accompanist-drawablepainter/0.37.3/accompanist-drawablepainter-0.37.3.pom
+  Sources: https://repo.maven.apache.org/maven2/com/google/accompanist/accompanist-drawablepainter/0.37.3/accompanist-drawablepainter-0.37.3-sources.jar
+  name: Accompanist Drawable Painter library
+  url: https://github.com/google/accompanist/
+  scm/url: https://github.com/google/accompanist/
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Google
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+com.google.guava:listenablefuture:1.0
+  Binary SHA-256: e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069
+  POM: https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.pom
+  Sources: https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0-sources.jar
+  name: Guava ListenableFuture only
+  Inherited license: Apache-2.0
+  Exact parent: com.google.guava:guava-parent:26.0-android
+  Parent POM: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom
+  Parent POM SHA-256: f8698ab46ca996ce889c1afc8ca4f25eb8ac6b034dc898d4583742360016cc04
+  Inherited licenses/license/name: The Apache Software License, Version 2.0
+  Inherited licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+com.hierynomus:asn-one:0.6.0
+  Binary SHA-256: e4f70fd92849b52240048b8ebace0c9a17d3bb7b9c882b3c7778cec3458495f5
+  POM: https://repo.maven.apache.org/maven2/com/hierynomus/asn-one/0.6.0/asn-one-0.6.0.pom
+  Sources: https://repo.maven.apache.org/maven2/com/hierynomus/asn-one/0.6.0/asn-one-0.6.0-sources.jar
+  name: asn-one
+  url: https://github.com/hierynomus/asn-one
+  scm/url: https://github.com/hierynomus/asn-one
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0
+  developers/developer/name: Jeroen van Erp
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+com.hierynomus:smbj:0.14.0
+  Binary SHA-256: f5cd63af2f343bfa13d41dbf50cfd251d2b99c4118fbe82b0e94ee0f93d1cc14
+  POM: https://repo.maven.apache.org/maven2/com/hierynomus/smbj/0.14.0/smbj-0.14.0.pom
+  Sources: https://repo.maven.apache.org/maven2/com/hierynomus/smbj/0.14.0/smbj-0.14.0-sources.jar
+  name: smbj
+  url: https://github.com/hierynomus/smbj
+  scm/url: https://github.com/hierynomus/smbj
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0
+  developers/developer/name: Jeroen van Erp
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+com.squareup.okio:okio-jvm:3.18.2
+  Binary SHA-256: 681fed549d1d2c63710f42c9eab433d642c71af778babd67035c50f8c425aaff
+  POM: https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.18.2/okio-jvm-3.18.2.pom
+  Sources: https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.18.2/okio-jvm-3.18.2-sources.jar
+  name: okio
+  url: https://github.com/lysine-dev/okio/
+  scm/url: https://github.com/lysine-dev/okio/
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Square, Inc.
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+io.coil-kt.coil3:coil-android:3.7.0
+  Binary SHA-256: 6b5620c7e40900c25a3ced6d470041b0ad5fe96410d877ef75de1e248af09968
+  POM: https://repo.maven.apache.org/maven2/io/coil-kt/coil3/coil-android/3.7.0/coil-android-3.7.0.pom
+  Sources: https://repo.maven.apache.org/maven2/io/coil-kt/coil3/coil-android/3.7.0/coil-android-3.7.0-sources.jar
+  name: coil
+  url: https://github.com/coil-kt/coil
+  scm/url: https://github.com/coil-kt/coil
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Coil Contributors
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+io.coil-kt.coil3:coil-compose-android:3.7.0
+  Binary SHA-256: b6f9eabb4c675f9c1dbfa9f86e08c12c6a7c97c8778c75d5aa9a9b208ae2838b
+  POM: https://repo.maven.apache.org/maven2/io/coil-kt/coil3/coil-compose-android/3.7.0/coil-compose-android-3.7.0.pom
+  Sources: https://repo.maven.apache.org/maven2/io/coil-kt/coil3/coil-compose-android/3.7.0/coil-compose-android-3.7.0-sources.jar
+  name: coil-compose
+  url: https://github.com/coil-kt/coil
+  scm/url: https://github.com/coil-kt/coil
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Coil Contributors
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+io.coil-kt.coil3:coil-compose-core-android:3.7.0
+  Binary SHA-256: a4d44ff90f18d868c48472e0a7d9006c153efd8a4a62f3a4a5a9678135b036a2
+  POM: https://repo.maven.apache.org/maven2/io/coil-kt/coil3/coil-compose-core-android/3.7.0/coil-compose-core-android-3.7.0.pom
+  Sources: https://repo.maven.apache.org/maven2/io/coil-kt/coil3/coil-compose-core-android/3.7.0/coil-compose-core-android-3.7.0-sources.jar
+  name: coil-compose-core
+  url: https://github.com/coil-kt/coil
+  scm/url: https://github.com/coil-kt/coil
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Coil Contributors
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+io.coil-kt.coil3:coil-core-android:3.7.0
+  Binary SHA-256: b0a03cf2ddde0e215b4a80bc4fc9b8e1ae4586de6c5dbf8b7d6333894ff8268a
+  POM: https://repo.maven.apache.org/maven2/io/coil-kt/coil3/coil-core-android/3.7.0/coil-core-android-3.7.0.pom
+  Sources: https://repo.maven.apache.org/maven2/io/coil-kt/coil3/coil-core-android/3.7.0/coil-core-android-3.7.0-sources.jar
+  name: coil-core
+  url: https://github.com/coil-kt/coil
+  scm/url: https://github.com/coil-kt/coil
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Coil Contributors
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+io.github.kyant0:backdrop-android:2.0.1
+  Binary SHA-256: 009744ad39a09c886bb40261c2c3dbbb0094ec0ef680800af7d5600d37db7597
+  POM: https://repo.maven.apache.org/maven2/io/github/kyant0/backdrop-android/2.0.1/backdrop-android-2.0.1.pom
+  Sources: https://repo.maven.apache.org/maven2/io/github/kyant0/backdrop-android/2.0.1/backdrop-android-2.0.1-sources.jar
+  name: Backdrop
+  url: https://github.com/Kyant0/AndroidLiquidGlass
+  scm/url: https://github.com/Kyant0/AndroidLiquidGlass
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Kyant
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+io.github.kyant0:shapes-android:1.2.1
+  Binary SHA-256: 93d3f62b2c0c801122d15fa18a29b3f23950dcdb224b0ce1d9db6fc8332e08ae
+  POM: https://repo.maven.apache.org/maven2/io/github/kyant0/shapes-android/1.2.1/shapes-android-1.2.1.pom
+  Sources: https://repo.maven.apache.org/maven2/io/github/kyant0/shapes-android/1.2.1/shapes-android-1.2.1-sources.jar
+  name: Shapes
+  url: https://github.com/Kyant0/Shapes
+  scm/url: https://github.com/Kyant0/Shapes
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Kyant
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+net.engio:mbassador:1.3.0
+  Binary SHA-256: f065031a490c88c9b20d34f3c9c4eb6e0dffe329c090788c383574e1ac7c6bba
+  POM: https://repo.maven.apache.org/maven2/net/engio/mbassador/1.3.0/mbassador-1.3.0.pom
+  Sources: https://repo.maven.apache.org/maven2/net/engio/mbassador/1.3.0/mbassador-1.3.0-sources.jar
+  name: mbassador
+  url: https://github.com/bennidi/mbassador
+  scm/url: git@github.com:bennidi/mbassador.git
+  licenses/license/name: MIT license
+  licenses/license/url: http://www.opensource.org/licenses/mit-license.php
+  developers/developer/name: Benjamin Diedrichsen
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+org.bouncycastle:bcprov-jdk18on:1.79
+  Binary SHA-256: 0d81ecc3124536b539bce9aa3fe9621b7f84c9cee371b635a5b31c78b79ab1da
+  POM: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79.pom
+  Sources: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79-sources.jar
+  name: Bouncy Castle Provider
+  url: https://www.bouncycastle.org/java.html
+  scm/url: https://github.com/bcgit/bc-java
+  licenses/license/name: Bouncy Castle Licence
+  licenses/license/url: https://www.bouncycastle.org/licence.html
+  developers/developer/name: The Legion of the Bouncy Castle Inc.
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+org.jetbrains.compose.animation:animation-android:1.13.0
+  Binary SHA-256: 0642aff4e12eb2a7ab97f6e69d1378b0e62c8e9805b40c2461b902210ed0ee5b
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/animation/animation-android/1.13.0/animation-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/animation/animation-android/1.13.0/animation-android-1.13.0-sources.jar
+  name: Compose Animation
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/animation/animation/LICENSE.txt
+
+org.jetbrains.compose.animation:animation-core-android:1.13.0
+  Binary SHA-256: b82d7323d6565beb83750313ef84c08cb4a722bc84f5eff07c404dff97c1cd39
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/animation/animation-core-android/1.13.0/animation-core-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/animation/animation-core-android/1.13.0/animation-core-android-1.13.0-sources.jar
+  name: Compose Animation Core
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/animation/animation-core/LICENSE.txt
+
+org.jetbrains.compose.foundation:foundation-android:1.13.0
+  Binary SHA-256: 3be773458cf5c7a4ce250d0b455eac96b1b147d9baa3a06f3345db9702e28baf
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/foundation/foundation-android/1.13.0/foundation-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/foundation/foundation-android/1.13.0/foundation-android-1.13.0-sources.jar
+  name: Compose Foundation
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/foundation/foundation/LICENSE.txt
+
+org.jetbrains.compose.foundation:foundation-layout-android:1.13.0
+  Binary SHA-256: ae2301283de4093d4e889291a24041421323508800d8520c3fd4dbbc3268590f
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/foundation/foundation-layout-android/1.13.0/foundation-layout-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/foundation/foundation-layout-android/1.13.0/foundation-layout-android-1.13.0-sources.jar
+  name: Compose Layouts
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/foundation/foundation-layout/LICENSE.txt
+
+org.jetbrains.compose.runtime:runtime-android:1.13.0
+  Binary SHA-256: 296fbd792a4c8f16af530c835a02f18fd3dac978fa04224dd1865caf4bc7c3bb
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/runtime/runtime-android/1.13.0/runtime-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/runtime/runtime-android/1.13.0/runtime-android-1.13.0-sources.jar
+  name: Compose Runtime
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/runtime/runtime/LICENSE.txt
+
+org.jetbrains.compose.runtime:runtime-saveable-android:1.13.0
+  Binary SHA-256: 8ebe7274b0e28fa3ef7ba293193b793422f988b652d4452a577f91dfc16c452e
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/runtime/runtime-saveable-android/1.13.0/runtime-saveable-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/runtime/runtime-saveable-android/1.13.0/runtime-saveable-android-1.13.0-sources.jar
+  name: Compose Saveable
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/runtime/runtime-saveable/LICENSE.txt
+
+org.jetbrains.compose.ui:ui-android:1.13.0
+  Binary SHA-256: 38bc9f09a0a5a07185cfec005327c6b19dd0099baed60a8f8d6fca739a6f8416
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-android/1.13.0/ui-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-android/1.13.0/ui-android-1.13.0-sources.jar
+  name: Compose UI
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/ui/ui/LICENSE.txt
+
+org.jetbrains.compose.ui:ui-geometry-android:1.13.0
+  Binary SHA-256: 2a561476e922837494395814b18087c30439e6fbeb8ea4f1e93fd82e102790ea
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-geometry-android/1.13.0/ui-geometry-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-geometry-android/1.13.0/ui-geometry-android-1.13.0-sources.jar
+  name: Compose Geometry
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/ui/ui-geometry/LICENSE.txt
+
+org.jetbrains.compose.ui:ui-graphics-android:1.13.0
+  Binary SHA-256: ba509d329aefb685ebf42e9c2292a998ed43b18049bc7ce084671ae55da51ca4
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-graphics-android/1.13.0/ui-graphics-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-graphics-android/1.13.0/ui-graphics-android-1.13.0-sources.jar
+  name: Compose Graphics
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/ui/ui-graphics/LICENSE.txt
+
+org.jetbrains.compose.ui:ui-text-android:1.13.0
+  Binary SHA-256: bc5e32ea3fde2e0a7c2d0ab516fa965fc351cdebaf7119f219cb3b34797cf40d
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-text-android/1.13.0/ui-text-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-text-android/1.13.0/ui-text-android-1.13.0-sources.jar
+  name: Compose UI Text
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/ui/ui-text/LICENSE.txt
+
+org.jetbrains.compose.ui:ui-unit-android:1.13.0
+  Binary SHA-256: 8d1add3b57449d0bf23a2a329a8f814ffc8bf18ec34b09ad35678da7d6851294
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-unit-android/1.13.0/ui-unit-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-unit-android/1.13.0/ui-unit-android-1.13.0-sources.jar
+  name: Compose Unit
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/ui/ui-unit/LICENSE.txt
+
+org.jetbrains.compose.ui:ui-util-android:1.13.0
+  Binary SHA-256: 7718689d929fe6dd724897a58cf0bb4db87032423bb08b35497db097979fd20f
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-util-android/1.13.0/ui-util-android-1.13.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/compose/ui/ui-util-android/1.13.0/ui-util-android-1.13.0-sources.jar
+  name: Compose Util
+  url: https://github.com/JetBrains/compose-multiplatform
+  scm/url: https://github.com/JetBrains/compose-multiplatform
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Compose Multiplatform Team
+  developers/developer/organization: JetBrains
+  Bundled original: META-INF/org/jetbrains/compose/ui/ui-util/LICENSE.txt
+
+org.jetbrains.kotlin:kotlin-stdlib:2.5.0
+  Binary SHA-256: 6163cdd7e635d01bf9f0329f9b4e7f67bb46454497c235e82d129fee470183a7
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.5.0/kotlin-stdlib-2.5.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.5.0/kotlin-stdlib-2.5.0-sources.jar
+  name: Kotlin Stdlib
+  url: https://kotlinlang.org/
+  scm/url: https://github.com/JetBrains/kotlin
+  licenses/license/name: Apache-2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Kotlin Team
+  developers/developer/organization: JetBrains
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0
+  Binary SHA-256: c2cb206d27017c7d1bf5ff179787397543d13748dbabb0d7237e1585e0b29044
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.11.0/kotlinx-coroutines-android-1.11.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.11.0/kotlinx-coroutines-android-1.11.0-sources.jar
+  name: kotlinx-coroutines-android
+  url: https://github.com/Kotlin/kotlinx.coroutines
+  scm/url: https://github.com/Kotlin/kotlinx.coroutines
+  licenses/license/name: Apache-2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: JetBrains Team
+  developers/developer/organization: JetBrains
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0
+  Binary SHA-256: d1d75aa01dffbb4d1c520e67e4c4e7f5f6174718e7cb4632412503f2f0e604fa
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.11.0/kotlinx-coroutines-core-jvm-1.11.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.11.0/kotlinx-coroutines-core-jvm-1.11.0-sources.jar
+  name: kotlinx-coroutines-core
+  url: https://github.com/Kotlin/kotlinx.coroutines
+  scm/url: https://github.com/Kotlin/kotlinx.coroutines
+  licenses/license/name: Apache-2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: JetBrains Team
+  developers/developer/organization: JetBrains
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3
+  Binary SHA-256: f0adde45864144475385cf4aa7e0b7feb27f61fcf9472665ed98cc971b06b1eb
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3-sources.jar
+  name: kotlinx-serialization-core
+  url: https://github.com/Kotlin/kotlinx.serialization
+  scm/url: https://github.com/Kotlin/kotlinx.serialization
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: JetBrains Team
+  developers/developer/organization: JetBrains
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+org.jetbrains:annotations:26.1.0
+  Binary SHA-256: ebc7aec252ed0c7d2d04c039d7f00e69f7b86b1f493c741d67b3ef31b986b054
+  POM: https://repo.maven.apache.org/maven2/org/jetbrains/annotations/26.1.0/annotations-26.1.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jetbrains/annotations/26.1.0/annotations-26.1.0-sources.jar
+  name: JetBrains Java Annotations
+  url: https://github.com/JetBrains/java-annotations
+  scm/url: https://github.com/JetBrains/java-annotations
+  licenses/license/name: The Apache Software License, Version 2.0
+  licenses/license/url: https://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: JetBrains Team
+  developers/developer/organization: JetBrains
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+org.jspecify:jspecify:1.0.0
+  Binary SHA-256: 1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab
+  POM: https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom
+  Sources: https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0-sources.jar
+  name: JSpecify annotations
+  url: http://jspecify.org/
+  scm/url: https://github.com/jspecify/jspecify/
+  licenses/license/name: The Apache License, Version 2.0
+  licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
+  developers/developer/name: Kevin Bourrillion
+  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+
+org.slf4j:slf4j-api:2.0.9
+  Binary SHA-256: 0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c
+  POM: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.pom
+  Sources: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9-sources.jar
+  name: SLF4J API Module
+  url: http://www.slf4j.org
+  Bundled original: META-INF/LICENSE.txt
+
+Fixed-version upstream supplements (verbatim originals, no implementation reused):
+MBassador-1.3.0-MIT.txt
+  Source: https://raw.githubusercontent.com/bennidi/mbassador/744c029ea08c536b3c2fd7f86bcf4ad04b5d311b/LICENSE
+  SHA-256: ab2654d8c44f6816b82afa9c45bd79a5b203b7b08634a67a95d02b26aa9a7fec
+BouncyCastle-1.79-LICENSE-source.txt
+  Source: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79-sources.jar!/org/bouncycastle/LICENSE.java
+  SHA-256: 4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715

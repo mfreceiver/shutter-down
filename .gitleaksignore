@@ -1,0 +1,5 @@
+# gitleaks known false positives (kept so local hooks and CI scans stay green).
+# The two 40-hex strings below are public upstream git commit IDs embedded in
+# third-party LICENSE source URLs (license provenance), not credentials.
+app/tools/refresh_license_assets.py:bare-40-hex-token:101
+app/src/main/assets/licenses/INDEX.txt:bare-40-hex-token:1467

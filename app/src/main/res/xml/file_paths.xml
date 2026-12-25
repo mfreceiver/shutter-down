@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- v0.1.5 分享：所选图片先渲染成上传同款 JPG（可读名 + .jpg）放 cacheDir/share/<本次子目录>/ 再授权，
+     不暴露保管副本原片（含 EXIF/位置），也避免 UUID 无扩展名（面板显示长名、无缩略图、微信判非图片）。
+     仅暴露 cache 下的 share/ 子树；私有 vault（filesDir/vault-v1）不再经 FileProvider 暴露。 -->
+<paths>
+    <cache-path name="share" path="share/" />
+</paths>

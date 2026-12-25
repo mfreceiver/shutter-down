@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<resources>
+    <!-- v0.1.6（R06 D-2）：窗口主题随系统明暗——浅色用 Light 父主题（冷启动窗口为浅色底、系统栏图标深色），
+         深色见 values-night/themes.xml，避免深色模式冷启动先闪一帧白。应用内容仍由 Compose 主题绘制。 -->
+    <style name="Theme.ShutterDown" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: GPL-3.0-only
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# release signing (do not publish)
+release.keystore
+*.keystore
+*.jks
+keystore.properties
+/shutter-down-*.apk
+# 大小写变体（2026-11-04）：仓库根的 ShutterDown-vX.Y.Z.apk 构建产物，防误提交
+/ShutterDown-*.apk
+__pycache__/

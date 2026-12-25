@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<resources>
+    <string name="import_check_progress">检查中 %1$d/%2$d</string>
+    <string name="import_saved_progress">已导入 %1$d/%2$d</string>
+    <string name="task_operation_in_progress">正在处理任务…</string>
+    <string name="task_history_original_path">建任务路径：%1$s</string>
+    <string name="task_upload_exit_background">退出后，上传会在后台继续。重新打开应用后，可在上传任务页查看进度或停止上传。</string>
+    <string name="conflict_local_original">本地原图</string>
+    <string name="conflict_local_unavailable">本地缩略图不可用</string>
+</resources>
