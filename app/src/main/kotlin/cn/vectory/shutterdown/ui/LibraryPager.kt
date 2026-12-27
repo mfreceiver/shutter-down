@@ -76,3 +76,7 @@ internal fun libraryPageEffect(pageOffset: Float): LibraryPageEffect {
         translationFraction = -pageOffset.coerceIn(-1f, 1f) * PAGE_EFFECT_PARALLAX,
     )
 }
+
+/** 以连续页坐标计算高亮，跨过半页时 currentPage 与 offset 同时变化，合计不跳变。 */
+internal fun libraryTabHighlight(page: Int, currentPage: Int, offset: Float): Float =
+    (1f - abs((currentPage - page) + offset)).coerceIn(0f, 1f)

@@ -2,6 +2,13 @@
 package cn.vectory.shutterdown.ui
 
 import android.graphics.Bitmap
+import android.view.ViewConfiguration
+import android.widget.OverScroller
+import androidx.compose.ui.input.pointer.util.VelocityTracker
+import androidx.compose.ui.input.pointer.util.addPointerInputChange
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.Velocity
+import kotlin.math.ceil
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.fadeIn
@@ -43,6 +50,7 @@ import cn.vectory.shutterdown.core.*
 import cn.vectory.shutterdown.platform.imaging.AndroidImageRenderer
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.awaitCancellation
+import kotlinx.coroutines.cancel
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.coroutines.withContext
 import java.io.File
@@ -82,7 +90,9 @@ internal fun PhotoViewer(
     var transform by remember(effectiveFile.path) { mutableStateOf(ViewerTransform()) }
     var viewSize by remember { mutableStateOf(ViewerSize(0f, 0f)) }
     val latestOnSingleTap by rememberUpdatedState(onSingleTap)
-    // 手势动画（双击放大/还原、捏合越界松手回弹）：同一时刻只有一个动画；新手势/换照片即取消。
+    val context = LocalContext.current
+    val config = remember(context) { ViewConfiguration.get(context) }
+    // 手势动画（双击、回弹、惯性平移）：同一时刻只有一个动画；新手势/换照片即取消。
     val animScope = rememberCoroutineScope()
     val animJob = remember(effectiveFile.path) { arrayOfNulls<Job>(1) }
     DisposableEffect(effectiveFile.path) { onDispose { animJob[0]?.cancel() } }
@@ -148,13 +158,8 @@ internal fun PhotoViewer(
             else LoadingState("正在加载…")
         } else {
             val imageBitmap = remember(image) { image.asImageBitmap() }
-            val content = fitContentSize(viewSize, image.width, image.height)
-            // 渲染时再夹取一次：有效版/原图宽高比可能不同，切换瞬间旧平移不得越界。
-            // 允许越界（捏合橡皮筋），松手后由 animateTransform 的 spring 回弹到正常范围。
-            val shown = clampViewerTransform(transform, viewSize, content, allowOvershoot = true)
             Image(imageBitmap, if (originalReady) "导入原图" else "有效版本预览",
                 Modifier.fillMaxSize()
-                    .graphicsLayer { alpha = imageAlpha.value }
                     // 双击 1×↔2.5×（围绕点击点），Medium 250ms 动画过渡
                     .pointerInput(effectiveFile.path, image) {
                         detectTapGestures(
@@ -178,14 +183,28 @@ internal fun PhotoViewer(
                             imageWidth = image.width,
                             imageHeight = image.height,
                             onTransform = { transform = it },
-                            onGestureStart = { animJob[0]?.cancel() },
-                            onGestureEnd = {
+                            onGestureStart = {
+                                val running = animJob[0]?.isActive == true
+                                animJob[0]?.cancel()
+                                running
+                            },
+                            onGestureEnd = { velocity ->
                                 // 捏合越界松手：spring 回弹到 [1,6]×。
                                 val currentSize = viewSize
                                 val content = fitContentSize(currentSize, image.width, image.height)
                                 val from = clampViewerTransform(transform, currentSize, content, allowOvershoot = true)
                                 val to = clampViewerTransform(transform, currentSize, content)
-                                if (from != to) animateTransform(from, to, spring(stiffness = Spring.StiffnessMediumLow))
+                                if (from != to) {
+                                    animateTransform(from, to, spring(stiffness = Spring.StiffnessMediumLow))
+                                } else if (velocity != Velocity.Zero && isViewerZoomed(from.scale)) {
+                                    animJob[0]?.cancel()
+                                    animJob[0] = animScope.launch {
+                                        flingViewer(OverScroller(context), config, from, currentSize, content, velocity) {
+                                            if (viewSize == currentSize) transform = it
+                                            else cancel()
+                                        }
+                                    }
+                                }
                             },
                         )
                     }
@@ -219,7 +238,16 @@ internal fun PhotoViewer(
                             }
                         }
                     }
-                    .graphicsLayer(scaleX = shown.scale, scaleY = shown.scale, translationX = shown.x, translationY = shown.y),
+                    // 只在图层读取逐帧状态。切换原图时按实际宽高比重新限制平移。
+                    .graphicsLayer {
+                        val content = fitContentSize(viewSize, image.width, image.height)
+                        val shown = clampViewerTransform(transform, viewSize, content, allowOvershoot = true)
+                        alpha = imageAlpha.value
+                        scaleX = shown.scale
+                        scaleY = shown.scale
+                        translationX = shown.x
+                        translationY = shown.y
+                    },
                 contentScale = ContentScale.Fit)
         }
         // 角标加 scrim 底色（亮图上也可读），与图库徽章同款半透明胶囊 + 固定白字。
@@ -253,33 +281,45 @@ internal fun PhotoViewer(
  * 注意：内层（本检测器）先于外层 Pager 收到事件，看不到 Pager 事后是否消费；它只能靠
  * [shouldConsumeViewerGesture] 预判是否放行，并在后续事件里若发现已被消费（isConsumed）则结束本轮手势。
  */
-private suspend fun PointerInputScope.detectViewerTransform(
+internal suspend fun PointerInputScope.detectViewerTransform(
     current: () -> ViewerTransform,
     viewSize: () -> ViewerSize,
     imageWidth: Int,
     imageHeight: Int,
     onTransform: (ViewerTransform) -> Unit,
-    onGestureStart: () -> Unit = {},
-    onGestureEnd: () -> Unit = {},
+    onGestureStart: () -> Boolean,
+    onGestureEnd: (Velocity) -> Unit,
 ) {
     awaitEachGesture {
-        awaitFirstDown(requireUnconsumed = false)
-        onGestureStart()
+        val down = awaitFirstDown(requireUnconsumed = false)
+        val interrupted = onGestureStart()
+        if (interrupted) down.consume()
+        val tracker = VelocityTracker()
+        tracker.addPointerInputChange(down)
+        var singlePointer = true
+        var dragging = false
+        var consumedElsewhere: Boolean
         var zoomAcc = 1f
         var panAcc = Offset.Zero
-        var pastSlop = false
+        var pastSlop = interrupted
         val slop = viewConfiguration.touchSlop
         do {
             val event = awaitPointerEvent()
-            val consumedElsewhere = event.changes.any { it.isConsumed }
+            consumedElsewhere = event.changes.any { it.isConsumed }
             if (!consumedElsewhere) {
+                // 多指质心在抬指时会突变，整次捏合都不推算单指惯性。
+                singlePointer = singlePointer && event.changes.singleOrNull()?.id == down.id
+                if (singlePointer) tracker.addPointerInputChange(event.changes.single())
                 val zoom = event.calculateZoom()
-                val pan = event.calculatePan()
+                var pan = event.calculatePan()
                 if (!pastSlop) {
                     zoomAcc *= zoom
                     panAcc += pan
                     val zoomMotion = abs(1f - zoomAcc) * event.calculateCentroidSize(useCurrent = false)
-                    if (zoomMotion > slop || panAcc.getDistance() > slop) pastSlop = true
+                    val distance = panAcc.getDistance()
+                    pastSlop = zoomMotion > slop || distance > slop
+                    // 首帧仅应用越过触摸阈值的位移，避免慢拖起步时跳动。
+                    if (pastSlop && singlePointer) pan = panAcc * (1f - slop / distance)
                 }
                 if (pastSlop && (zoom != 1f || pan != Offset.Zero)) {
                     val view = viewSize()
@@ -292,8 +332,10 @@ private suspend fun PointerInputScope.detectViewerTransform(
                         maxPanX = maxViewerPan(content.width, view.width, t.scale),
                         maxPanY = maxViewerPan(content.height, view.height, t.scale),
                     )
+                    dragging = consume && singlePointer
                     if (consume) {
-                        val centroid = event.calculateCentroid(useCurrent = true)
+                        // transformViewerBy 会再叠加 pan，缩放锚点应取移动前的质心。
+                        val centroid = event.calculateCentroid(useCurrent = false)
                         val cx = if (centroid.isSpecified) centroid.x - size.width / 2f else 0f
                         val cy = if (centroid.isSpecified) centroid.y - size.height / 2f else 0f
                         onTransform(transformViewerBy(t, zoom, pan.x, pan.y, cx, cy, view, content, allowOvershoot = true))
@@ -302,7 +344,42 @@ private suspend fun PointerInputScope.detectViewerTransform(
                 }
             }
         } while (!consumedElsewhere && event.changes.any { it.pressed })
-        onGestureEnd()
+        val velocity = if (!consumedElsewhere && dragging && singlePointer) tracker.calculateVelocity()
+            else Velocity.Zero
+        onGestureEnd(velocity)
+    }
+}
+
+/** 用相对位移保留拖动终点的小数像素。两个轴分别到边停下，新按下取消帧循环。 */
+internal suspend fun flingViewer(
+    scroller: OverScroller,
+    config: ViewConfiguration,
+    from: ViewerTransform,
+    view: ViewerSize,
+    content: ViewerSize,
+    velocity: Velocity,
+    onFrame: (ViewerTransform) -> Unit,
+) {
+    val maxX = maxViewerPan(content.width, view.width, from.scale)
+    val maxY = maxViewerPan(content.height, view.height, from.scale)
+    fun speed(v: Float, offset: Float, limit: Float) = viewerFlingVelocity(
+        v, offset, limit, config.scaledMinimumFlingVelocity, config.scaledMaximumFlingVelocity,
+    )
+    val vx = speed(velocity.x, from.x, maxX)
+    val vy = speed(velocity.y, from.y, maxY)
+    if (vx == 0 && vy == 0) return
+    scroller.fling(
+        0, 0, vx, vy,
+        -ceil(maxX + from.x).toInt(), ceil(maxX - from.x).toInt(),
+        -ceil(maxY + from.y).toInt(), ceil(maxY - from.y).toInt(),
+    )
+    while (!scroller.isFinished) {
+        withFrameNanos {
+            if (scroller.computeScrollOffset()) {
+                val next = from.copy(x = from.x + scroller.currX, y = from.y + scroller.currY)
+                onFrame(clampViewerTransform(next, view, content))
+            }
+        }
     }
 }
 
@@ -310,7 +387,7 @@ private data class ViewerFrame(val bitmap: Bitmap? = null, val problem: String? 
 
 @Composable
 private fun producePreview(file: File, maxEdge: Int): State<ViewerFrame> =
-    // lastModified() 是磁盘 stat：缩放/平移每帧都会重组，不能放进组合期直接调用（v0.1.5），按路径只取一次。
+    // lastModified() 是磁盘 stat，按路径只取一次。
     produceState(ViewerFrame(), file.path, remember(file.path) { file.lastModified() }) {
         value = ViewerFrame()
         var owned: Bitmap? = null

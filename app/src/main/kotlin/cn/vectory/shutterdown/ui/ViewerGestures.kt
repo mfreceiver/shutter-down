@@ -149,3 +149,11 @@ private fun canPanAlong(delta: Float, offset: Float, maxPan: Float): Boolean =
  */
 internal fun isViewerLongPressStillValid(distanceFromDown: Float, touchSlop: Float, pressedCount: Int, consumed: Boolean): Boolean =
     pressedCount == 1 && !consumed && distanceFromDown <= touchSlop
+
+/** 每轴独立判断，贴边时仍可沿另一轴滑行。速度单位为 px/s。 */
+internal fun viewerFlingVelocity(
+    velocity: Float, offset: Float, maxPan: Float, minimum: Int, maximum: Int,
+): Int {
+    if (!velocity.isFinite() || abs(velocity) <= minimum || !canPanAlong(velocity, offset, maxPan)) return 0
+    return velocity.toInt().coerceIn(-maximum, maximum)
+}

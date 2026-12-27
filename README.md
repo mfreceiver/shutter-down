@@ -2,7 +2,7 @@
 
 Shutter-Down 是一款 Android 照片归档工具：把手机上的照片按拍摄时间命名后，经 SMB 上传到自己的 NAS 共享目录。照片只在本机与你的服务器之间传输，不经过任何第三方服务。
 
-当前公开源码版本为 **v0.14.1**。版本变更见 [CHANGELOG](docs/CHANGELOG.md)，发版流程见 [RELEASE.md](docs/RELEASE.md)。
+当前公开源码版本为 **v0.15.0**。版本变更见 [CHANGELOG](docs/CHANGELOG.md)，发版流程见 [RELEASE.md](docs/RELEASE.md)。
 
 ## 主要功能
 

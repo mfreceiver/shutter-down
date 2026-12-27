@@ -152,7 +152,7 @@ internal fun LibraryScreen(
             if (programmaticTarget == target) programmaticTarget = null
         }
     }
-    // pager → view：用户滑动时 currentPage 越过半页即写回，底部 tab 高亮与顶栏标题/动作随手指跟随。
+    // pager → view：用户滑动时 currentPage 越过半页即写回，顶栏标题/动作同步更新，底栏高亮直接读取连续偏移。
     val currentView by rememberUpdatedState(library.view)
     LaunchedEffect(pagerState) {
         snapshotFlow { (programmaticTarget != null) to pagerState.currentPage }.collect { (suppressed, page) ->
@@ -240,22 +240,28 @@ internal fun LibraryScreen(
         // 玻璃组件（tab 条与 FAB）都是 pager 的兄弟节点：真实 blur 只能通过本 Provider 拿到背景层。
         // 2026-11-16 把 Provider 范围从 tab 条扩到 FAB——GlassFab 不经过 GlassSurface、自带 drawBackdrop，
         // 读不到背景层时仍回退为原来的半透明实色（视觉与旧版一致），读到才做真实 backdrop blur。
+        fun highlight(view: LibraryView) = libraryTabHighlight(
+            libraryViewToPage(view), pagerState.currentPage, pagerState.currentPageOffsetFraction,
+        )
         CompositionLocalProvider(LocalGlassBackdrop provides glassBackdrop) {
             GlassTabBar(Modifier.align(tabBarAlignment).padding(start = tabBarStartPadding, bottom = 16.dp)) {
                 GlassTab(
                     selected = library.view == LibraryView.HOME,
+                    highlight = { highlight(LibraryView.HOME) },
                     label = "主页",
                     icon = Icons.Filled.Home,
                     onClick = { model.setView(LibraryView.HOME) },
                 )
                 GlassTab(
                     selected = library.view == LibraryView.LIBRARY,
+                    highlight = { highlight(LibraryView.LIBRARY) },
                     label = "图库",
                     icon = Icons.AutoMirrored.Filled.List,
                     onClick = { model.setView(LibraryView.LIBRARY) },
                 )
                 GlassTab(
                     selected = library.view == LibraryView.PENDING_UPLOAD,
+                    highlight = { highlight(LibraryView.PENDING_UPLOAD) },
                     label = "待上传",
                     icon = Icons.Filled.CloudUpload,
                     onClick = { model.setView(LibraryView.PENDING_UPLOAD) },

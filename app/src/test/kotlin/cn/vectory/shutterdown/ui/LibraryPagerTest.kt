@@ -91,4 +91,11 @@ class LibraryPagerTest {
         val a = listOf(0f, 0.25f, 0.5f, 0.75f, 1f).map { libraryPageEffect(it).alpha }
         assertEquals(a.sortedDescending(), a)
     }
+
+    @Test fun tabHighlightFollowsDragAcrossThePageSwitch() {
+        assertEquals(0.75f, libraryTabHighlight(0, 0, 0.25f))
+        assertEquals(0.25f, libraryTabHighlight(1, 0, 0.25f))
+        assertEquals(0f, libraryTabHighlight(2, 0, 0.25f))
+        assertEquals(libraryTabHighlight(0, 0, 0.5f), libraryTabHighlight(0, 1, -0.5f))
+    }
 }

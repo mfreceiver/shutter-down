@@ -133,4 +133,13 @@ class ViewerGesturesTest {
         assertFalse(isViewerLongPressStillValid(0f, 8f, 1, true))
         assertFalse(isViewerLongPressStillValid(0f, 8f, 0, false))
     }
+
+    @Test fun flingRespectsPlatformSpeedsAndAvailableSpace() {
+        fun speed(v: Float, x: Float) = viewerFlingVelocity(v, x, 100f, 50, 8000)
+        assertEquals(0, speed(50f, 0f))
+        assertEquals(0, speed(-500f, -100f))
+        assertEquals(8000, speed(9000f, -100f))
+        assertEquals(-8000, speed(-9000f, 100f))
+        assertEquals(0, speed(Float.NaN, 0f))
+    }
 }

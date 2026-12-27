@@ -2,7 +2,6 @@
 package cn.vectory.shutterdown.ui
 
 import android.graphics.RuntimeShader
-import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.tween
@@ -541,6 +540,7 @@ internal fun GlassTabBar(modifier: Modifier = Modifier, content: @Composable Row
 @Composable
 internal fun GlassTab(
     selected: Boolean,
+    highlight: () -> Float,
     label: String,
     icon: ImageVector,
     onClick: () -> Unit,
@@ -549,16 +549,14 @@ internal fun GlassTab(
     val hl = if (isSystemInDarkTheme()) GLASS_DARK_ALPHA_FACTOR else 1f
     val interaction = remember { MutableInteractionSource() }
     val pressed by interaction.collectIsPressedAsState()
-    val fill by animateColorAsState(
-        when {
-            // 选中+按下填充 0.26 上限由对比度反推（见文件头注释四象限表），0.34 会使暗色白照片端 <3:1。
-            selected && pressed -> colors.primary.copy(alpha = 0.26f)
-            selected -> colors.primary.copy(alpha = 0.22f)
-            pressed -> glassTabUnselectedPressedColor(isSystemInDarkTheme(), colors.onSurface)
-            else -> Color.Transparent
-        },
-        animationSpec = Motion.state(),
-        label = "glassTabFill",
+    // Pager 已驱动拖动、惯性和吸附。这里直接取进度，避免二次动画落后于手指。
+    val edge = highlight()
+    val press by animateFloatAsState(if (pressed) 1f else 0f, Motion.state(), label = "glassTabPress")
+    val pressedColor = glassTabUnselectedPressedColor(isSystemInDarkTheme(), colors.onSurface)
+    val fill = lerp(
+        pressedColor.copy(alpha = pressedColor.alpha * press),
+        colors.primary.copy(alpha = 0.22f + 0.04f * press),
+        edge,
     )
     // 选中态前景——亮色主题用 onSurface（深色 #191C1B，primary #0F6256 图标会被同色
     // 填充拖暗的底色压到 <3:1）；暗色主题用 primary 混入 25% 白（见下方"图标矩形保守下界"CR 表）。
@@ -570,12 +568,7 @@ internal fun GlassTab(
     } else {
         colors.onSurface
     }
-    val tint by animateColorAsState(
-        if (selected) selectedTint else colors.onSurfaceVariant,
-        animationSpec = Motion.state(),
-        label = "glassTabTint",
-    )
-    val edge by animateFloatAsState(if (selected) 1f else 0f, Motion.state(), label = "glassTabEdge")
+    val tint = lerp(colors.onSurfaceVariant, selectedTint, edge)
     val scale = pressScale(pressed)
     Box(
         Modifier
