@@ -8,10 +8,14 @@
 - 发版凭证：设置环境变量 `GITHUB_TOKEN`，或已通过 `gh auth login` 登录有该仓库权限的账号。凭证仅传给 `curl`，不写入仓库。
 - 签名：release 构建读取仓库根目录未跟踪的 `keystore.properties`（`storeFile`、`storePassword`、`keyAlias`、`keyPassword`），该文件与密钥库均已被 `.gitignore` 忽略。缺少该文件时不配置 release 签名，产物无法安装或发布。
 
+## 构建与验证
+
+使用 JDK 21 和 Android SDK 构建。`scripts/verify.sh` 默认离线复用依赖缓存，首次运行可设 `GRADLE_OFFLINE=0`。发版门禁可单独运行 `./scripts/verify.sh --release`，该命令包含单元测试、Lint、Python 约束测试、架构边界检查与 release APK 构建；签名配置见上述前置条件。主机验证不代替 [真机冒烟测试](SMOKE_TESTS.md)。
+
 ## 步骤
 
 1. 更新 [`app/build.gradle.kts`](<../app/build.gradle.kts>) 的 `versionName` 与 `versionCode`，或保持不动由脚本写入目标版本并把 `versionCode` 加一。
-2. 在 [`CHANGELOG.md`](CHANGELOG.md) 新增恰好一个 `## vX.Y.Z` 小节（或改用 `--note-file PATH` 提供发布说明）。
+2. 在 [`CHANGELOG.md`](CHANGELOG.md) 新增恰好一个 `## vX.Y.Z` 小节；如需覆盖 Release 正文，可用 `--note-file PATH`，但仍须保留该版本小节。正文应写已核实的用户可见变化，空内容和占位文字会被拒绝。
 3. 预览：`scripts/release.sh --dry-run X.Y.Z "一句话摘要"`。只做本地校验，不访问远端。
 4. 执行：`scripts/release.sh X.Y.Z "一句话摘要"`。脚本会依次：
    - 运行 `scripts/verify.sh --release`（单元测试、Lint、release 构建），并用 `apksigner` 校验签名产物；

@@ -79,6 +79,21 @@ if [[ -n "$note_file" ]]; then
     note=$override_note
     note_source=$note_file
 fi
+# 空标题或占位文字不是可发布的说明；在 dry-run 阶段也要停止。
+printf '%s\n' "$note" | python3 -c '
+import re, sys
+text = sys.stdin.read()
+for line in text.splitlines():
+    if re.match(r"^\s*#+(?:\s|$)", line):
+        continue
+    line = re.sub(r"^\s*(?:#+\s*|[-*+]\s*|\d+[.)]\s*)", "", line).strip()
+    if not line or re.fullmatch(r"(?i)(?:todo|tbd|待补充|待填写|占位|暂无|n/?a|[.。…—_-]+)[.!。…\s]*", line):
+        continue
+    if re.fullmatch(r"[\W_]+", line):
+        continue
+    sys.exit(0)
+sys.exit(1)
+' || die '发布说明为空或仅含占位文字，请先填写并核对。'
 
 read_version() {
     awk '
