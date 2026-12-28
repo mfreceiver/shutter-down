@@ -98,8 +98,8 @@ shutil.copyfile(ROOT / 'LICENSE', ASSETS / 'LICENSE-GPL-3.0.txt')
 shutil.copyfile(ROOT / 'third_party/licenses/Apache-2.0.txt', ASSETS / 'Apache-2.0.txt')
 # Fixed-version originals supplement binaries whose archives omit their license.
 supplements = [
-    ('MBassador-1.3.0-MIT.txt', 'MBassador-1.3.0-MIT.txt', 'https://raw.githubusercontent.com/bennidi/mbassador/744c029ea08c536b3c2fd7f86bcf4ad04b5d311b/LICENSE'),
-    ('bcprov-jdk18on-1.79-sources-org_bouncycastle_LICENSE.java', 'BouncyCastle-1.79-LICENSE-source.txt', 'https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79-sources.jar!/org/bouncycastle/LICENSE.java'),
+    ('MBassador-1.3.2-MIT.txt', 'MBassador-1.3.2-MIT.txt', 'https://raw.githubusercontent.com/bennidi/mbassador/60c153fb72868fc31e535852cf0c420022d26c2b/LICENSE'),
+    ('bcprov-jdk18on-1.85.2-sources-org_bouncycastle_LICENSE.java', 'BouncyCastle-1.85.2-LICENSE-source.txt', 'https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.85.2/bcprov-jdk18on-1.85.2-sources.jar!/org/bouncycastle/LICENSE.java'),
 ]
 index += ['Fixed-version upstream supplements (verbatim originals, no implementation reused):']
 for source_name, asset_name, source_url in supplements:

@@ -77,7 +77,9 @@ internal object VaultConstraints {
             }
             if (ownsTransaction) run("COMMIT")
         } catch (e: Throwable) {
-            if (ownsTransaction) runCatching { run("ROLLBACK") }
+            if (ownsTransaction) {
+                val _ = runCatching { run("ROLLBACK") }
+            }
             throw e
         }
     }

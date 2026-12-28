@@ -24,6 +24,7 @@ import java.time.ZoneOffset
  * user saw, unknown items / non-preview remotes report NotAvailable, and collector cancellation
  * propagates into the remote read (a cancelled preview never delivers bytes).
  */
+@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
 class RemotePreviewQueueTest {
 
     private val snapshot = TargetSnapshot("srv-1", "photos", "shutter", 1)

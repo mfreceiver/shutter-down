@@ -2,7 +2,7 @@
 // 目录浏览（2026-11-02 用户指令：目标表单"浏览"入口）：在已认证的共享内逐级列举子目录。
 // 失败映射遵守"逐层具体错误"要求：连接失败 / 认证失败 / 共享不存在 /
 // 路径不存在 / 权限不足分别给出可读文案并附 NTSTATUS 名称，绝不笼统"失败"。
-// 注意：smbj 0.14 无共享枚举 API（无 RAP/SAMR），共享名不可自动列举——由调用方从表单
+// 注意：本应用不自动列举共享名——由调用方从表单
 // 已填绝对路径取 share，或让用户手输共享名（诚实提示，不猜不谎报）。
 package cn.vectory.shutterdown.platform.smb
 
@@ -163,7 +163,7 @@ class SmbBrowser(private val manager: SmbConnectionManager = SmbConnectionManage
 
     /**
      * 列举 [endpoint.directory]（"" = 共享根，"/" 分隔）下的目录与文件。
-     * shareName 来自 [SmbEndpoint.shareName]；共享枚举不可行（smbj 0.14 无 RAP/SAMR），
+     * shareName 来自 [SmbEndpoint.shareName]；本应用不枚举共享，
      * 共享名由调用方提供。
      */
     fun listDirectory(endpoint: SmbEndpoint, password: CharArray): SmbBrowseOutcome {

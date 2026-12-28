@@ -421,7 +421,7 @@ class SmbRemoteTargetSemanticsTest {
         try { t.deleteOwnPart(".sd-x-1.part", "smb:vsn=12345678:idx=deadbeefdeadbeef"); fail("expected refusal") }
         catch (e: RemotePartOwnershipMismatchException) {
             assertEquals("not our part file", e.message)
-            assertTrue("dedicated mismatch type stays an IllegalStateException for callers", e is IllegalStateException)
+            assertTrue("dedicated mismatch type stays an IllegalStateException for callers", IllegalStateException::class.java.isInstance(e))
         }
         assertTrue(s.files.containsKey(".sd-x-1.part"))   // nothing deleted
     }

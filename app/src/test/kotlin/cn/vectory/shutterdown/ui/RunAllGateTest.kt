@@ -31,7 +31,7 @@ class RunAllGateTest {
 
     @Test fun `exception during work still re-arms via finally`() {
         val gate = RunAllGate()
-        runCatching {
+        org.junit.Assert.assertThrows(IllegalStateException::class.java) {
             gate.tryEnter()
             try { error("upload aggregation blew up") } finally { gate.leave() }
         }

@@ -1156,7 +1156,7 @@ class SingleWriterUploadQueueTest {
         var driftRefusals = 0; private set
         var previewReads = 0; private set
         private fun gate() {
-            try { password(); passwordFetches++ } catch (e: TargetDriftIOException) { driftRefusals++; throw e }
+            try { password().fill('\u0000'); passwordFetches++ } catch (e: TargetDriftIOException) { driftRefusals++; throw e }
         }
         override fun createExclusiveAndWrite(
             partName: String,

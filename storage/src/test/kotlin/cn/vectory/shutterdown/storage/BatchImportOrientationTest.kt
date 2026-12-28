@@ -99,7 +99,7 @@ class BatchImportOrientationTest {
         val job = q.createJob(listOf(photo.id), "t-1", gesture)
         assertTrue(job.toString(), job is VaultResult.Success)
         q.runJob((job as VaultResult.Success).value) // Manual trigger pumps
-        assertTrue(repo.uploadStore.itemsOf((job as VaultResult.Success).value).isEmpty())
+        assertTrue(repo.uploadStore.itemsOf(job.value).isEmpty())
         assertTrue(db.dao().photo(photo.id) == null)
 
         // Optional editor tool still works on a fresh import: one-shot CAS confirmation

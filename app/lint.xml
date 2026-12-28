@@ -2,21 +2,12 @@
 <!-- SPDX-License-Identifier: GPL-3.0-only -->
 <lint>
     <issue id="NewerVersionAvailable">
-        <ignore regexp="^A newer version of com\.hierynomus:smbj than 0\.14\.0 is available:" />
         <ignore regexp="^A newer version of org\.robolectric:robolectric than 4\.14\.1 is available:" />
         <ignore regexp="^A newer version of io\.github\.kyant0:backdrop than 2\.0\.1 is available:" />
     </issue>
     <issue id="GradleDependency">
         <!-- androidx.biometric:biometric 固定版本，不随其他依赖升级。 -->
         <ignore regexp="^A newer version of androidx\.biometric:biometric than 1\.1\.0 is available:" />
-        <!-- androidx.fragment:fragment-ktx 固定版本，不随其他依赖升级。 -->
-        <ignore regexp="androidx\.fragment:fragment\-ktx than 1\.8\.5 is available" />
-        <!-- androidx.exifinterface:exifinterface 固定版本，不随其他依赖升级。 -->
-        <ignore regexp="androidx\.exifinterface:exifinterface than 1\.4\.1 is available" />
-        <!-- androidx.test.ext:junit 固定版本，不随其他依赖升级。 -->
-        <ignore regexp="androidx\.test\.ext:junit than 1\.2\.1 is available" />
-        <!-- androidx.test:runner 固定版本，不随其他依赖升级。 -->
-        <ignore regexp="androidx\.test:runner than 1\.6\.2 is available" />
         <!-- 应用导入 JVM 回归复用 storage 已验证的 Robolectric 版本，仅用于测试。 -->
         <ignore regexp="org\.robolectric:robolectric than 4\.14\.1 is available" />
     </issue>

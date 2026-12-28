@@ -19,6 +19,7 @@ import java.time.ZoneOffset
  * - Target 已删除 → 回退冻结快照（不静默）；
  * - 服务器连接配置漂移（configVersion 前进）→ guardEndpointFrozen 仍拒绝（防密码漂移语义不变）。
  */
+@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
 class CurrentTargetResolutionTest {
 
     private val frozen = TargetSnapshot("srv-1", "photos", "shutter", 1)

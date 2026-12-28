@@ -36,7 +36,7 @@ internal fun pruneStaleShareEntries(root: File, keep: File?, nowMillis: Long, ma
 
 /** 清空 [root] 的全部内容（启动时用）；失败静默。 */
 internal fun clearShareRoot(root: File) {
-    root.listFiles()?.forEach { runCatching { it.deleteRecursively() } }
+    root.listFiles()?.forEach { val _ = runCatching { it.deleteRecursively() } }
 }
 
 /**

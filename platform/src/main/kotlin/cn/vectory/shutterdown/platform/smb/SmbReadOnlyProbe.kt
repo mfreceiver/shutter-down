@@ -94,7 +94,9 @@ class SmbReadOnlyProbe(
                                     var count = 0
                                     val iterator = directory.iterator()
                                     while (count < maxListedEntries && iterator.hasNext()) {
-                                        ensureActive(); iterator.next(); count++
+                                        ensureActive()
+                                        val _ = iterator.next()
+                                        count++
                                     }
                                     val truncated = iterator.hasNext()
                                     ensureActive()

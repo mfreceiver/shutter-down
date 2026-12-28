@@ -72,6 +72,7 @@ import java.util.concurrent.TimeUnit.SECONDS
  * used by [UploadStagedTriggerTest].
  */
 @RunWith(RobolectricTestRunner::class)
+@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
 class VaultUploadIntegrationTest {
 
     @get:Rule val tmp = TemporaryFolder()
@@ -1243,7 +1244,7 @@ class VaultUploadIntegrationTest {
         assertEquals(TimeSource.IMPORT_TIME.name, row.captureSource)
         // whole-seconds contract: the sub-second .500 tail is truncated away
         assertEquals(0, java.time.LocalDateTime.parse(row.captureWall!!).nano)
-        assertEquals(java.time.LocalDateTime.ofInstant(Instant.parse("2026-10-01T00:00:00Z"), java.time.ZoneId.systemDefault()), java.time.LocalDateTime.parse(row.captureWall!!))
+        assertEquals(java.time.LocalDateTime.ofInstant(Instant.parse("2026-10-01T00:00:00Z"), java.time.ZoneId.systemDefault()), java.time.LocalDateTime.parse(row.captureWall))
         val name = db.dao().name("legacy-1")
         assertNotNull("the legacy photo must be named in the same sweep", name)
         assertEquals(1L, name!!.seq)

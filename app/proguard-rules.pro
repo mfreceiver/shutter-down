@@ -22,7 +22,7 @@
 -keepnames class ** implements javax.security.auth.spi.LoginModule
 
 # --- BouncyCastle ---
-# SMBJ 0.14.0 uses the lightweight BC API directly through BCSecurityProvider.
+# SMBJ 0.15.0 uses the lightweight BC API directly through BCSecurityProvider.
 # Let R8 trace those calls. Recheck the minified APK's SMB paths on upgrades,
 # especially if a future client starts looking up a JCA provider by name.
 -keepnames class org.bouncycastle.** { *; }

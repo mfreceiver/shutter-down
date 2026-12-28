@@ -220,8 +220,10 @@ class SourceDeleteViewModel internal constructor(
     private fun abandonAsync(token: String, eligible: Boolean = false) {
         viewModelScope.launch(start = kotlinx.coroutines.CoroutineStart.UNDISPATCHED) {
             withContext(kotlinx.coroutines.NonCancellable + Dispatchers.IO) {
-                if (eligible) runCatching { repository.abandonSourceDelete(token, "NOT_ELIGIBLE") }
-                else runCatching { repository.abandonSourceDelete(token) }
+                val _ = runCatching {
+                    if (eligible) repository.abandonSourceDelete(token, "NOT_ELIGIBLE")
+                    else repository.abandonSourceDelete(token)
+                }
             }
         }
     }

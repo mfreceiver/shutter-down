@@ -165,7 +165,7 @@ class UploadViewModel internal constructor(
                     mutableSendSession.value = when (result) {
                         is VaultResult.Success -> {
                             // A preference write must never turn a committed enqueue into a retry.
-                            runCatching { recordRecentTarget(targetId) }
+                            val _ = runCatching { recordRecentTarget(targetId) }
                             current.copy(submittingTargetId = null, success = SendSuccess(frozenIds, label))
                         }
                         else -> current.copy(submittingTargetId = null, error = present(result))

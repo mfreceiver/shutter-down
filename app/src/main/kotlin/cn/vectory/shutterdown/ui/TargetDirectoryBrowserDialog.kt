@@ -35,7 +35,7 @@ import cn.vectory.shutterdown.core.Server
 
 /**
  * 目录选择器（起点规则 / 详尽错误）：共享内逐级浏览，
- * 「选定此目录」回填绝对路径；无 share 起点时手输共享名（smbj 0.14 无共享枚举 API，不猜不谎报）。
+ * 「选定此目录」回填绝对路径；无 share 起点时手输共享名。
  * 失败信息为逐层具体文案（连接失败/认证失败/共享不存在/路径不存在/权限不足 + NTSTATUS）。
  */
 @Composable

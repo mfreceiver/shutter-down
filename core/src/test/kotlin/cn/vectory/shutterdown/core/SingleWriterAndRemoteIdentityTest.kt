@@ -76,7 +76,7 @@ class SingleWriterAndRemoteIdentityTest {
         assertEquals(ItemState.CONFLICT_WAITING, item.state)
         // 模拟升级前入库的行：conflictSeen 读回时 size 字段缺失（null），而远端此刻的真实身份带 size。
         val legacySeen = item.conflictSeen!!.copy(sizeBytes = null, lastWriteEpochMs = null)
-        val freshWithSize = item.conflictSeen!!.copy(sizeBytes = 5L, lastWriteEpochMs = 123L)
+        val freshWithSize = item.conflictSeen.copy(sizeBytes = 5L, lastWriteEpochMs = 123L)
         assertEquals("legacy null-size row must equal the fresh sized identity", legacySeen, freshWithSize)
         // 用户确认的快照是 legacySeen；替换必须成功而非再次弹冲突（旧 equals 会 != → toConflict）。
         val decided = queue.decide(item.id, ConflictDecision.Replace(legacySeen), gesture)

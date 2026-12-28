@@ -52,7 +52,7 @@ class MainActivity : FragmentActivity() {
     }
 
     override fun onDestroy() {
-        runCatching { unregisterReceiver(screenOffReceiver) }
+        val _ = runCatching { unregisterReceiver(screenOffReceiver) }
         super.onDestroy()
     }
 

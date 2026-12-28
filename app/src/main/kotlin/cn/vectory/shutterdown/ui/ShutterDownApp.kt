@@ -125,7 +125,7 @@ fun ShutterDownApp(
     val orientationContext = LocalContext.current
     LaunchedEffect(freeRotation) {
         (orientationContext as? android.app.Activity)?.let { activity ->
-            runCatching {
+            val _ = runCatching {
                 activity.requestedOrientation =
                     if (freeRotation) android.content.pm.ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
                     else android.content.pm.ActivityInfo.SCREEN_ORIENTATION_PORTRAIT

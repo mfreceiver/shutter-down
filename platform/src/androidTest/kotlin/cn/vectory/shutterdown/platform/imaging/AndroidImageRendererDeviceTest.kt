@@ -50,9 +50,9 @@ class AndroidImageRendererDeviceTest {
         jpeg.inputStream().use {
             val info = JpegInspector.requireUploadFormat(it, PixelSize(80, 40))
             assertTrue(info.exif!!.conformsUploadAllowlist())
-            assertEquals("2026:12:13 09:05:07", info.exif!!.capture?.dateTimeOriginal)
-            assertEquals("123", info.exif!!.capture?.subSecTimeOriginal)
-            assertEquals("+08:00", info.exif!!.capture?.offsetTimeOriginal)
+            assertEquals("2026:12:13 09:05:07", info.exif.capture?.dateTimeOriginal)
+            assertEquals("123", info.exif.capture?.subSecTimeOriginal)
+            assertEquals("+08:00", info.exif.capture?.offsetTimeOriginal)
         }
         val decoded = BitmapFactory.decodeFile(jpeg.path)!!
         try { near(Color.RED, decoded.getPixel(10, 20)); near(Color.WHITE, decoded.getPixel(70, 20)) }

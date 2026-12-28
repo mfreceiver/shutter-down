@@ -8,36 +8,36 @@ Original bundled notices are in ORIGINAL-NOTICES.txt, unedited between separator
 Apache components without bundled text use the official Apache-2.0.txt included here.
 Copyright is copied only when upstream supplies it; none is invented.
 
-androidx.activity:activity-compose:1.13.0
-  Binary SHA-256: 2b5da3033d4924e833868e140c3edfc0c03208710b6b9fb2c9d9a47560ba55fa
-  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0.pom
-  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0-sources.jar
+androidx.activity:activity-compose:1.13.1
+  Binary SHA-256: a1de0b76e75b941a5db5e7dd5308b855c3302c4a8a5aba4210d9aae17e8da883
+  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.1/activity-compose-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.1/activity-compose-1.13.1-sources.jar
   name: Activity Compose
-  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.0
+  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.1
   scm/url: https://cs.android.com/androidx/platform/frameworks/support
   licenses/license/name: The Apache Software License, Version 2.0
   licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
   developers/developer/name: The Android Open Source Project
   Bundled original: META-INF/androidx/activity/activity-compose/LICENSE.txt
 
-androidx.activity:activity-ktx:1.13.0
-  Binary SHA-256: b5541dc5f74e35389f1e9fdca8b5770c49d2c1360de16f398ce5c1e07a003244
-  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0.pom
-  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0-sources.jar
+androidx.activity:activity-ktx:1.13.1
+  Binary SHA-256: 193a7f28bfb54b8b7b39c241452b136c6c3bdaf68f2953c1176de4a05a2d1783
+  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.1/activity-ktx-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.1/activity-ktx-1.13.1-sources.jar
   name: Activity Kotlin Extensions
-  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.0
+  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.1
   scm/url: https://cs.android.com/androidx/platform/frameworks/support
   licenses/license/name: The Apache Software License, Version 2.0
   licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
   developers/developer/name: The Android Open Source Project
   Bundled original: META-INF/androidx/activity/activity-ktx/LICENSE.txt
 
-androidx.activity:activity:1.13.0
-  Binary SHA-256: bd4f19a5f00effed0eecad0a310b1f2169b9fc66236a3ba743a222eb77747ee1
-  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0.pom
-  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0-sources.jar
+androidx.activity:activity:1.13.1
+  Binary SHA-256: b54d282c7e9a8ea2d4af398113f024aa3d21ff56fa6b3ce7dbc51af49126eb4c
+  POM: https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.1/activity-1.13.1.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.1/activity-1.13.1-sources.jar
   name: Activity
-  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.0
+  url: https://developer.android.com/jetpack/androidx/releases/activity#1.13.1
   scm/url: https://cs.android.com/androidx/platform/frameworks/support
   licenses/license/name: The Apache Software License, Version 2.0
   licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
@@ -428,12 +428,12 @@ androidx.concurrent:concurrent-futures:1.1.0
   developers/developer/name: The Android Open Source Project
   No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
 
-androidx.core:core-ktx:1.19.1
-  Binary SHA-256: 9a3e2919e64026ad18b42bf9931e8fea90a6a70e95e13a26519841e926fe5913
-  POM: https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.19.1/core-ktx-1.19.1.pom
-  Sources: https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.19.1/core-ktx-1.19.1-sources.jar
+androidx.core:core-ktx:1.20.0
+  Binary SHA-256: 9b37dab1d25a6bf1e300740bde8772ecfda2d45fdfbc72382b1e0317b4b57b8d
+  POM: https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.20.0/core-ktx-1.20.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.20.0/core-ktx-1.20.0-sources.jar
   name: Core Kotlin Extensions
-  url: https://developer.android.com/jetpack/androidx/releases/core#1.19.1
+  url: https://developer.android.com/jetpack/androidx/releases/core#1.20.0
   scm/url: https://cs.android.com/androidx/platform/frameworks/support
   licenses/license/name: The Apache Software License, Version 2.0
   licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
@@ -452,12 +452,12 @@ androidx.core:core-viewtree:1.0.0
   developers/developer/name: The Android Open Source Project
   Bundled original: META-INF/androidx/core/core-viewtree/LICENSE.txt
 
-androidx.core:core:1.19.1
-  Binary SHA-256: 08108ea780205bd54603088a62a6dd5378f63bd25542674be24cd4cdb8191a09
-  POM: https://dl.google.com/dl/android/maven2/androidx/core/core/1.19.1/core-1.19.1.pom
-  Sources: https://dl.google.com/dl/android/maven2/androidx/core/core/1.19.1/core-1.19.1-sources.jar
+androidx.core:core:1.20.0
+  Binary SHA-256: b1444c654bc768db71461ec5a9e7665911cf17e3c6818ca4a225057a497f27a7
+  POM: https://dl.google.com/dl/android/maven2/androidx/core/core/1.20.0/core-1.20.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/core/core/1.20.0/core-1.20.0-sources.jar
   name: Core
-  url: https://developer.android.com/jetpack/androidx/releases/core#1.19.1
+  url: https://developer.android.com/jetpack/androidx/releases/core#1.20.0
   scm/url: https://cs.android.com/androidx/platform/frameworks/support
   licenses/license/name: The Apache Software License, Version 2.0
   licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
@@ -548,29 +548,29 @@ androidx.exifinterface:exifinterface:1.4.2
   developers/developer/name: The Android Open Source Project
   Bundled original: META-INF/androidx/exifinterface/exifinterface/LICENSE.txt
 
-androidx.fragment:fragment-ktx:1.8.5
-  Binary SHA-256: 8023b7963ec91db7d005d3e915faa78b5c1a2b3cadbfd90a1fd29eb299af494c
-  POM: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment-ktx/1.8.5/fragment-ktx-1.8.5.pom
-  Sources: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment-ktx/1.8.5/fragment-ktx-1.8.5-sources.jar
+androidx.fragment:fragment-ktx:1.9.2
+  Binary SHA-256: 03370a3d17d7f63429f6f51c37e13b48c47468f9c59245015c1d8934d381067e
+  POM: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment-ktx/1.9.2/fragment-ktx-1.9.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment-ktx/1.9.2/fragment-ktx-1.9.2-sources.jar
   name: Fragment Kotlin Extensions
-  url: https://developer.android.com/jetpack/androidx/releases/fragment#1.8.5
+  url: https://developer.android.com/jetpack/androidx/releases/fragment#1.9.2
   scm/url: https://cs.android.com/androidx/platform/frameworks/support
   licenses/license/name: The Apache Software License, Version 2.0
   licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
   developers/developer/name: The Android Open Source Project
-  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+  Bundled original: META-INF/androidx/fragment/fragment-ktx/LICENSE.txt
 
-androidx.fragment:fragment:1.8.5
-  Binary SHA-256: 1dcb3a05d1b4815951eb492d80e883add888d5f24429d6423a8ad7fae14f48cd
-  POM: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.8.5/fragment-1.8.5.pom
-  Sources: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.8.5/fragment-1.8.5-sources.jar
+androidx.fragment:fragment:1.9.2
+  Binary SHA-256: a1dfaa6c95cc0e70442ca87e63bab1b74ce3ab675dd04e503d55b5a7d8e6729b
+  POM: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.9.2/fragment-1.9.2.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.9.2/fragment-1.9.2-sources.jar
   name: fragment
-  url: https://developer.android.com/jetpack/androidx/releases/fragment#1.8.5
+  url: https://developer.android.com/jetpack/androidx/releases/fragment#1.9.2
   scm/url: https://cs.android.com/androidx/platform/frameworks/support
   licenses/license/name: The Apache Software License, Version 2.0
   licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
   developers/developer/name: The Android Open Source Project
-  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+  Bundled original: META-INF/androidx/fragment/fragment/LICENSE.txt
 
 androidx.graphics:graphics-path:1.1.0
   Binary SHA-256: d031370d45ba4129a175fe9de913328a512b01a3c267e0eaf6b9b759f35842ae
@@ -980,17 +980,17 @@ androidx.startup:startup-runtime:1.1.1
   developers/developer/name: The Android Open Source Project
   No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
 
-androidx.tracing:tracing:1.2.0
-  Binary SHA-256: 6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2
-  POM: https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0.pom
-  Sources: https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0-sources.jar
-  name: Android Tracing
-  url: https://developer.android.com/jetpack/androidx/releases/tracing#1.2.0
+androidx.tracing:tracing-android:2.0.0
+  Binary SHA-256: b21800b83ed0e3e214742c8a94edee90130e0a9970c85e59161d161546f5fe9a
+  POM: https://dl.google.com/dl/android/maven2/androidx/tracing/tracing-android/2.0.0/tracing-android-2.0.0.pom
+  Sources: https://dl.google.com/dl/android/maven2/androidx/tracing/tracing-android/2.0.0/tracing-android-2.0.0-sources.jar
+  name: Tracing
+  url: https://developer.android.com/jetpack/androidx/releases/tracing#2.0.0
   scm/url: https://cs.android.com/androidx/platform/frameworks/support
   licenses/license/name: The Apache Software License, Version 2.0
   licenses/license/url: http://www.apache.org/licenses/LICENSE-2.0.txt
   developers/developer/name: The Android Open Source Project
-  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+  Bundled original: META-INF/androidx/tracing/tracing/LICENSE.txt
 
 androidx.vectordrawable:vectordrawable-animated:1.1.0
   Binary SHA-256: 76da2c502371d9c38054df5e2b248d00da87809ed058f3363eae87ce5e2403f8
@@ -1101,10 +1101,10 @@ com.hierynomus:asn-one:0.6.0
   developers/developer/name: Jeroen van Erp
   No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
 
-com.hierynomus:smbj:0.14.0
-  Binary SHA-256: f5cd63af2f343bfa13d41dbf50cfd251d2b99c4118fbe82b0e94ee0f93d1cc14
-  POM: https://repo.maven.apache.org/maven2/com/hierynomus/smbj/0.14.0/smbj-0.14.0.pom
-  Sources: https://repo.maven.apache.org/maven2/com/hierynomus/smbj/0.14.0/smbj-0.14.0-sources.jar
+com.hierynomus:smbj:0.15.0
+  Binary SHA-256: af60f2ada54e51e3c511bbff292af516f9cfc007630aa7a53ccc1409403800fe
+  POM: https://repo.maven.apache.org/maven2/com/hierynomus/smbj/0.15.0/smbj-0.15.0.pom
+  Sources: https://repo.maven.apache.org/maven2/com/hierynomus/smbj/0.15.0/smbj-0.15.0-sources.jar
   name: smbj
   url: https://github.com/hierynomus/smbj
   scm/url: https://github.com/hierynomus/smbj
@@ -1197,10 +1197,10 @@ io.github.kyant0:shapes-android:1.2.1
   developers/developer/name: Kyant
   No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
 
-net.engio:mbassador:1.3.0
-  Binary SHA-256: f065031a490c88c9b20d34f3c9c4eb6e0dffe329c090788c383574e1ac7c6bba
-  POM: https://repo.maven.apache.org/maven2/net/engio/mbassador/1.3.0/mbassador-1.3.0.pom
-  Sources: https://repo.maven.apache.org/maven2/net/engio/mbassador/1.3.0/mbassador-1.3.0-sources.jar
+net.engio:mbassador:1.3.2
+  Binary SHA-256: 469e2e9c68271eadaff12483bbb1abc640ea9973af7fa0519250e04f503aca67
+  POM: https://repo.maven.apache.org/maven2/net/engio/mbassador/1.3.2/mbassador-1.3.2.pom
+  Sources: https://repo.maven.apache.org/maven2/net/engio/mbassador/1.3.2/mbassador-1.3.2-sources.jar
   name: mbassador
   url: https://github.com/bennidi/mbassador
   scm/url: git@github.com:bennidi/mbassador.git
@@ -1209,17 +1209,17 @@ net.engio:mbassador:1.3.0
   developers/developer/name: Benjamin Diedrichsen
   No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
 
-org.bouncycastle:bcprov-jdk18on:1.79
-  Binary SHA-256: 0d81ecc3124536b539bce9aa3fe9621b7f84c9cee371b635a5b31c78b79ab1da
-  POM: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79.pom
-  Sources: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79-sources.jar
+org.bouncycastle:bcprov-jdk18on:1.85.2
+  Binary SHA-256: 986b0fb92ec10e0c66b43e036ce0077e6150cfaecd1db9fb92b56672e157afe5
+  POM: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.85.2/bcprov-jdk18on-1.85.2.pom
+  Sources: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.85.2/bcprov-jdk18on-1.85.2-sources.jar
   name: Bouncy Castle Provider
-  url: https://www.bouncycastle.org/java.html
+  url: https://www.bouncycastle.org/download/bouncy-castle-java/
   scm/url: https://github.com/bcgit/bc-java
   licenses/license/name: Bouncy Castle Licence
   licenses/license/url: https://www.bouncycastle.org/licence.html
   developers/developer/name: The Legion of the Bouncy Castle Inc.
-  No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
+  Bundled original: META-INF/LICENSE.md
 
 org.jetbrains.compose.animation:animation-android:1.13.0
   Binary SHA-256: 0642aff4e12eb2a7ab97f6e69d1378b0e62c8e9805b40c2461b902210ed0ee5b
@@ -1454,18 +1454,18 @@ org.jspecify:jspecify:1.0.0
   developers/developer/name: Kevin Bourrillion
   No LICENSE/NOTICE file in published binary; see declared POM license and upstream source.
 
-org.slf4j:slf4j-api:2.0.9
-  Binary SHA-256: 0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c
-  POM: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.pom
-  Sources: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9-sources.jar
+org.slf4j:slf4j-api:2.0.18
+  Binary SHA-256: 44508fd1576500688c790b190acdd16fec4f8c79a3e0b900afd70503cf055f55
+  POM: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18.pom
+  Sources: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18-sources.jar
   name: SLF4J API Module
   url: http://www.slf4j.org
   Bundled original: META-INF/LICENSE.txt
 
 Fixed-version upstream supplements (verbatim originals, no implementation reused):
-MBassador-1.3.0-MIT.txt
-  Source: https://raw.githubusercontent.com/bennidi/mbassador/744c029ea08c536b3c2fd7f86bcf4ad04b5d311b/LICENSE
+MBassador-1.3.2-MIT.txt
+  Source: https://raw.githubusercontent.com/bennidi/mbassador/60c153fb72868fc31e535852cf0c420022d26c2b/LICENSE
   SHA-256: ab2654d8c44f6816b82afa9c45bd79a5b203b7b08634a67a95d02b26aa9a7fec
-BouncyCastle-1.79-LICENSE-source.txt
-  Source: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.79/bcprov-jdk18on-1.79-sources.jar!/org/bouncycastle/LICENSE.java
+BouncyCastle-1.85.2-LICENSE-source.txt
+  Source: https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.85.2/bcprov-jdk18on-1.85.2-sources.jar!/org/bouncycastle/LICENSE.java
   SHA-256: 4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715

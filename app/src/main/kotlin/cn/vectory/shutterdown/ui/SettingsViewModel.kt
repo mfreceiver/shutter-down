@@ -445,7 +445,7 @@ class SettingsViewModel internal constructor(
     /** 浏览器里的一条目录项（目录可进入；文件仅展示确认位置）。 */
     data class BrowseState(
         val serverId: String? = null,
-        /** 当前共享名；空 = 尚无 share 起点（smbj 0.14 无共享枚举，需手输共享名）。 */
+        /** 当前共享名；空 = 尚无 share 起点（需手输共享名）。 */
         val share: String = "",
         /** 当前目录（共享内 "/" 分隔组件）。 */
         val path: List<String> = emptyList(),
@@ -522,7 +522,7 @@ class SettingsViewModel internal constructor(
         if (needsShareInput) {
             mutableBrowse.value = BrowseState(
                 serverId = server.id,
-                error = "当前 SMB 客户端不支持枚举共享列表（smbj 0.14 无 RAP/SAMR），请先输入共享名。",
+                error = "请先输入共享名，再浏览其中的目录。",
             )
             return
         }
