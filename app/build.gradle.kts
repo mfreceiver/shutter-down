@@ -15,8 +15,8 @@ android {
         applicationId = "cn.vectory.shutterdown"
         minSdk = 34
         targetSdk = 34
-        versionCode = 66
-        versionName = "0.15.0"
+        versionCode = 67
+        versionName = "0.15.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildTypes {
